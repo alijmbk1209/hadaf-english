@@ -22,6 +22,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}
 .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .en{unicode-bidi:isolate;direction:ltr;font-weight:500}p{margin:0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.nt{border:2px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:18px;display:grid;gap:12px}.nt h3{font-size:24px}.nt>div{background:var(--soft);border-radius:12px;padding:10px 14px}.nt .en{direction:ltr;text-align:left;font-size:18px;font-weight:500}.nt .en b{color:var(--ok)}.nt small{font-size:15px;color:var(--mut)}
 </style></head><body>
 
 <style>
@@ -219,7 +220,7 @@ function lesson(b,u,s){
   <article class="les"><h2>${esc(c.t)}</h2><p class="sub">${esc(c.en)} · p. ${u.pg[s==='g'?0:1]}</p><p class="say">${F(c.say)}</p>
   <div class="form">${c.form.map(([a,x])=>`<div><span dir="${dirOf(a)}">${F(a)}</span><span dir="${/^[^\u0600-\u06ff]*[A-Za-z]/.test(x)?'ltr':'rtl'}">${F(x)}</span></div>`).join('')}</div>
   ${c.ex.map(([e,a])=>`<div class="ex">${spk(e)}<div><p>${F(e)}</p><p>${esc(a)}</p></div></div>`).join('')}
-  <div class="trap"><b>انتبه:</b> ${F(c.trap)}</div><div id="chk"><h3>تأكد إنك فهمت</h3><ol class="pips">${tag.map((t,j)=>`<li class="${ps[j]==null?'':good(j)?'y':'n'}" ${j===n?'aria-current="step"':''}>${esc(t)}</li>`).join('')}</ol>
+  <div class="trap"><b>انتبه:</b> ${F(c.trap)}</div>${c.note?`<div class="nt"><h3>${esc(c.note.t)}</h3><p>${F(c.note.say)}</p>${c.note.rows.map(([k,e,r])=>`<div><b>${esc(k)}</b><p class="en" dir="ltr">${F(e)}</p><small>${F(r)}</small></div>`).join('')}<p>${F(c.note.end)}</p></div>`:''}<div id="chk"><h3>تأكد إنك فهمت</h3><ol class="pips">${tag.map((t,j)=>`<li class="${ps[j]==null?'':good(j)?'y':'n'}" ${j===n?'aria-current="step"':''}>${esc(t)}</li>`).join('')}</ol>
   ${n<3?qHTML(qs[n],ps[n]):`<div class="why" role="status"><b>${[0,1,2].every(good)?'٣ من ٣! فهمت الدرس كله.':`جبت ${A([0,1,2].filter(good).length)} من ٣. راجع فوق: ${[0,1,2].filter(j=>!good(j)).map(j=>esc(tag[j])).join('، ')}.`}</b></div>`}
   <div class="row" style="margin-top:14px">${n<3&&ps[n]!=null?`<button class="btn" data-q>${n<2?'السؤال التالي':'النتيجة'}</button>`:''}${n===3&&![0,1,2].every(good)?'<button class="btn" data-re>أعد اللي غلطت فيه</button>':''}</div></div></article>
   <div class="foot"><button class="btn alt" data-j="${i-1}" ${i?'':'hidden'}>السابق</button><span></span>${i<L.length-1?`<button class="btn" data-j="${i+1}">الدرس التالي</button>`:`<a class="btn" style="text-decoration:none" href="#u${u.n}-${s==='g'?'fmf':'vocab'}">${s==='g'?'الجزء التالي: FMF':'التالي: الفوكاب'}</a>`}</div>`};
@@ -303,25 +304,25 @@ function vocab(b,us){
 }
 
 /* ---------- tests ---------- */
-let bf='all';const BF=[['all','الكل'],['v','فوكاب'],['g','قرامر'],['r','من مراجعة الأستاذ'],['p','فهم النصوص']];
+let bf='all';const BF=[['all','الكل'],['r','من مراجعة الأستاذ'],['v','فوكاب'],['g','قرامر'],['s','بأسلوب الأستاذ'],['p','فهم النصوص']];
 function test(b,kind){
   const isU=kind[0]==='u',isB=/^b\d/.test(kind),n=+kind.slice(1);
   if(isB&&!BANK[n].some(x=>x.type===bf))bf='all';
   const pool=f=>BANK[n].filter(x=>f==='all'||x.type===f);
-  const V3=[0,4,5,6,8,9,11,12,18,21,22,23,26,27,29],isV=x=>x.type==='v'||x.type==='r'&&(x.id[0]==='3'?V3.includes(+x.id.slice(2)):+x.id.slice(2)<(x.id[0]==='4'?14:15));
-  const start=()=>{let ids;const gs=n=>Object.keys(G).filter(k=>k[0]===String(n)&&/^\d[gfx]\d/.test(k)),vo=n=>BANK[n].filter(isV).map(x=>x.id),gr=n=>[...BANK[n].filter(x=>x.type!=='p'&&!isV(x)).map(x=>x.id),...gs(n)],vs=n=>words(n).map(w=>w.id);
+  const V3=[0,4,5,6,8,9,11,12,18,21,22,23,26,27,29],tq=x=>x.type==='r',isV=x=>x.type==='v'||x.id[1]==='o'||x.id[1]==='r'&&(x.id[0]==='3'?V3.includes(+x.id.slice(2)):+x.id.slice(2)<(x.id[0]==='4'?14:15));
+  const start=()=>{let ids;const gs=n=>Object.keys(G).filter(k=>k[0]===String(n)&&/^\d[gfx]\d/.test(k)),id=x=>x.id,vo=n=>BANK[n].filter(x=>isV(x)&&!tq(x)).map(id),gr=n=>[...BANK[n].filter(x=>x.type!=='p'&&!isV(x)&&!tq(x)).map(id),...gs(n)],tv=n=>shuf(BANK[n].filter(x=>tq(x)&&isV(x)).map(id)),tg=n=>shuf(BANK[n].filter(x=>tq(x)&&!isV(x)).map(id)),vs=n=>words(n).map(w=>w.id);
     if(isB)ids=shuf(pool(bf)).sort((a,b)=>get('q:'+a.id)-get('q:'+b.id)).slice(0,10).map(x=>x.id);
-    else if(isU)ids=[...shuf(vo(n)).slice(0,9),...shuf(vs(n)).slice(0,3),...shuf(gr(n)).slice(0,12)];
+    else if(isU)ids=[...shuf([...tv(n).slice(0,7),...shuf(vo(n)).slice(0,3),...shuf(vs(n)).slice(0,2)]),...shuf([...tg(n).slice(0,8),...shuf(gr(n)).slice(0,4)])];
     else if(kind==='final'){const c=PASS.map((P,i)=>[get('n:'+i),Math.random(),i]).sort((a,b)=>a[0]-b[0]||a[1]-b[1])[0][2];put('n:'+c,get('n:'+c)+1);
-      ids=[...shuf(UNITS.flatMap(u=>shuf(vo(u.n)).slice(0,2))),...shuf(UNITS.flatMap(u=>shuf(gr(u.n)).slice(0,2))),...PASS[c].q.map(q=>q.id)]}
+      ids=[...shuf(UNITS.flatMap(u=>[tv(u.n)[0],shuf(vo(u.n))[0]])),...shuf(UNITS.flatMap(u=>[tg(u.n)[0],shuf(gr(u.n))[0]])),...PASS[c].q.map(q=>q.id)]}
     else ids=shuf(wrongs()).slice(0,20);
     quiz={kind,i:0,ok:0,p:null,bad:[],qs:(isU||kind==='final'?ids:shuf(ids)).map(mk)};draw();scrollTo({top:0})};
   const draw=()=>{
     if(!quiz||quiz.kind!==kind){
       const best=get('t:'+(isU?n:kind)),m=wrongs().length;
       if(isB){const P=pool(bf),d=P.filter(x=>get('q:'+x.id)).length;
-        b.innerHTML=`<h2 style="font-size:34px">بنك الأسئلة</h2><p class="lead">جملة ناقصة وثلاث خيارات، بأسلوب بنك المدرسة أو أصعب شوي. ${n===3?'قسم «من مراجعة الأستاذ» أسئلته من بنك أستاذك نفسه.':'قسم «بأسلوب الأستاذ» أسئلة كتبها Claude على نفس طريقة بنك الوحدة ٣، مو من الأستاذ نفسه.'} كل جولة ١٠ أسئلة، ويبدأ باللي ما حليته صح.</p>
-        <div class="seg">${BF.filter(([k])=>k==='all'||BANK[n].some(x=>x.type===k)).map(([k,t])=>`<button data-f="${k}" aria-pressed="${bf===k}">${k==='r'&&n!==3?'بأسلوب الأستاذ':t} (${A(pool(k).length)})</button>`).join('')}</div>
+        b.innerHTML=`<h2 style="font-size:34px">بنك الأسئلة</h2><p class="lead">جملة ناقصة وثلاث خيارات، بأسلوب بنك المدرسة أو أصعب شوي. قسم «من مراجعة الأستاذ» فيه أسئلة بنك الأستاذ نفسه لهذي الوحدة، ابدأ فيه.${n===3?'':' وقسم «بأسلوب الأستاذ» كتبه Claude على نفس الطريقة.'} كل جولة ١٠ أسئلة، ويبدأ باللي ما حليته صح.</p>
+        <div class="seg">${BF.filter(([k])=>k==='all'||BANK[n].some(x=>x.type===k)).map(([k,t])=>`<button data-f="${k}" aria-pressed="${bf===k}">${t} (${A(pool(k).length)})</button>`).join('')}</div>
         <p>جاوبت صح على <b>${A(d)}</b> من ${A(P.length)}</p><div class="prog"><i style="width:${100*d/P.length}%"></i></div><button class="btn" data-go>${d===P.length?'أعد من جديد':'ابدأ جولة'}</button>`;return}
       b.innerHTML=kind==='mistakes'?`<h1>أخطائي</h1><p class="lead">كل سؤال تغلط فيه يجي هنا، وإذا جاوبته صح يطلع من القائمة.</p>${m?`<p class="big" style="font-size:72px;color:var(--ok)">${A(m)}</p><p style="margin-bottom:18px">سؤال ينتظرك تصلّحه</p><button class="btn" data-go>ابدأ المراجعة</button>`:`<p>ما عندك أخطاء الحين. حل اختبار وحدة وارجع هنا.</p>`}`
       :`${isU?`<h2 style="font-size:34px">اختبار الوحدة ${A(n)}</h2><p class="lead">١٢ فوكاب و١٢ قرامر، نفس عدد اختبارك، وتتغيّر كل مرة. تحتاج ٨٠٪ عشان يتسجّل الهدف.</p>`:`<h1>محاكي الاختبار</h1><p class="lead">نفس شكل اختبارك من الوحدات الست: ١٢ فوكاب، ١٢ قرامر، وقطعة جديدة فيها ٤ صح وغلط و٣ خيارات. التعبير (موضوعين) تتدرب عليه في صفحة «التعبير».</p>`}${best?`<p style="margin-bottom:16px">أفضل نتيجة لك: <b>${A(best)}٪</b></p>`:''}<button class="btn" data-go>${best?'جرّب مرة ثانية':'ابدأ الاختبار'}</button>`;return}
@@ -336,7 +337,7 @@ function test(b,kind){
     if(d.f){bf=d.f;draw();return}if('home' in d){quiz=null;draw();return}
     if('ask' in d){const q=quiz.qs[quiz.i];ask({t:'سؤال من الاختبار',back:location.hash,data:{question:q.ask,options:q.opts,correct:q.ans,chosen:q.opts[quiz.p],why:q.why}});return}
     if('go' in d){if(kind==='mistakes'&&!wrongs().length){quiz=null;draw()}else start()}
-    else if(d.o&&quiz.p==null){const q=quiz.qs[quiz.i];quiz.p=+d.o;const ok=q.opts[quiz.p]===q.ans;if(ok)quiz.ok++;else quiz.bad.push(q);put('m:'+q.id,ok?0:1);if(BANK[q.id[0]]&&/^\d[bthrp]/.test(q.id)&&(ok||get('q:'+q.id)))put('q:'+q.id,ok?1:0);draw();b.querySelector('[data-nx]').focus({preventScroll:true})}
+    else if(d.o&&quiz.p==null){const q=quiz.qs[quiz.i];quiz.p=+d.o;const ok=q.opts[quiz.p]===q.ans;if(ok)quiz.ok++;else quiz.bad.push(q);put('m:'+q.id,ok?0:1);if(BANK[q.id[0]]&&/^\d[bthrpok]/.test(q.id)&&(ok||get('q:'+q.id)))put('q:'+q.id,ok?1:0);draw();b.querySelector('[data-nx]').focus({preventScroll:true})}
     else if('nx' in d){quiz.i++;quiz.p=null;if(quiz.i===quiz.qs.length&&kind!=='mistakes'&&!isB){const s=Math.round(100*quiz.ok/quiz.qs.length),k='t:'+(isU?n:kind);if(s>get(k))put(k,s)}draw();const pq=quiz?.qs[quiz.i];if(pq&&pq.id in PQ&&quiz.i>24)b.querySelector('.q').scrollIntoView({block:'center'});else scrollTo({top:0})}};
 }
 

@@ -2,7 +2,8 @@
 // #b vocabulary list words:   word | sentence | answer (empty = the word) | wrong | wrong
 // #t words from the lesson texts: word | Arabic | sentence | answer (empty = the word) | wrong | wrong
 // #h grammar:                 sentence | answer | wrong | wrong | why
-// #r unit 3: the teacher's own revision questions. Other units: questions written in the same style. Same shape as #h
+// #o vocabulary and #k grammar: the teacher's own revision questions (unit 3: #r). Same shape as #h
+// #r other units: questions written in the same style
 const BANK_RAW = `
 @1
 #b
@@ -79,7 +80,7 @@ Smoking affects your health. "To affect" means ____.|to produce a change in|to t
 A: Tell me about yourself. B: I'm from Jubail. ____, what do you do?|By the way|In fact|You see|By the way تفتح موضوع جديد. و In fact و You see تضيف معلومة.
 If something is transparent, it is ____.|open and honest|strong and active|poor and weak|transparent = شفاف وواضح وصادق. أما strong and active فهي vibrant.
 A thriving economy is ____.|strong and successful|poor|very old|thriving = مزدهر.
-"Hub" means ____.|a center|a start|an end|hub = مركز تلتقي فيه الأشياء.
+Dubai airport is a busy ____ for flights from all over the world.|hub|currency|citizen|hub = مركز رئيسي يتجمع فيه كل شي.
 Too many people live in this city. This problem is called ____.|overpopulation|unemployment|pollution|over + population = زيادة السكان عن الحد.
 My uncle can't find a job. ____ is a big problem in his country.|Unemployment|Terrorism|Globalization|ما فيه وظائف = unemployment بطالة.
 Earthquakes and floods are examples of natural ____.|disasters|economies|governments|natural disasters = كوارث طبيعية.
@@ -107,6 +108,67 @@ I ____ the answer when the teacher asked me.|knew|was knowing|know|know فعل �
 This book ____ to my brother.|belongs|is belonging|belong|belong فعل ملكية ما ياخذ ing، و This book مفرد.
 The population of the world ____ every year.|is increasing|increasing|are increasing|شي يتغير ويزيد: is + ing، وما نترك is.
 She ____ English for five years, and she still studies it.|has studied|studied|studies|لسّا تدرسها: مضارع تام مع for.
+#o
+A photo of dry land with deep cracks and a dead tree shows ____.|global warming|unemployment|overpopulation|أرض متشققة من الجفاف والحر = الاحتباس الحراري.
+"Vibrant" means ____.|strong and active|awake|quiet|vibrant = حيوي ونشيط، مثل vibrant society.
+"Transforming" means ____.|changing completely|moving|making worse|transform = يغيّر بالكامل.
+A photo of streets full of huge crowds shows ____.|overpopulation|global warming|natural disaster|زحمة ناس = زيادة السكان.
+A photo of money and bills is about the ____.|economy|endangered species|fresh water|فلوس وفواتير = اقتصاد.
+A photo of dark smoke from factories shows ____.|pollution|traffic|security|دخان المصانع = تلوث.
+"Transparent" means ____.|open and honest|unlocked|unclear|transparent = شفاف وصادق.
+"Ambitious" means ____.|determined to succeed|greedy|glorious|ambitious = طموح ومصمم ينجح.
+"Hub" means ____.|center|end|start|hub = مركز.
+"In fact" and "you see" are ____.|expressions used to add information|expressions used to introduce a new topic|expressions that mean "be part of"|تضيف معلومة، وغالبًا مفاجئة.
+"By the way" is an expression used to ____.|introduce a new topic|add surprising information|say goodbye|By the way = على فكرة، تفتح موضوع جديد.
+"To launch" means ____.|to send into space|to produce a change|to accept as part of life|launch = يطلق.
+A photo of a house destroyed by a storm shows ____.|a natural disaster|overpopulation|global warming|بيت مدمر من عاصفة = كارثة طبيعية.
+"To take for granted" means ____.|to accept as part of life|to send into space|to produce a change|يعتبره شي عادي وموجود دايم.
+A photo of the last few animals of their kind shows ____.|endangered species|economy|fresh water|حيوانات قليلة باقية = مهددة بالانقراض.
+"To establish" means ____.|to set up, start|to send into space|to provide a place for|establish = يؤسس.
+"To affect" means ____.|to produce a change|to send into space|to accept as part of life|affect = يؤثر.
+A photo of hundreds of cars that can't move shows ____.|traffic|pollution|security|سيارات واقفة = زحمة سير.
+"Enterprises" means ____.|businesses|schools|ideas|enterprises = شركات ومشاريع تجارية.
+"Thriving" means ____.|prosperous and strong|happy|poor|thriving = مزدهر، مثل thriving economy.
+"To diversify" means ____.|to make more varied|to widen|to improve|diversify = ينوّع. لا تتلخبط مع widen يوسّع.
+A photo of a guard who checks bags at the airport is about ____.|security|traffic|economy|تفتيش المطار = أمن.
+A photo of clean drinking water is about ____.|fresh water|economy|endangered species|ماء عذب للشرب = fresh water.
+A photo of a man with a "NEED JOB" sign shows ____.|unemployment|traffic|security|يدور وظيفة = بطالة.
+"To fit in" means ____.|to be part of|to add information|to introduce a new topic|fit in = يندمج ويصير جزء من المجموعة.
+"To host" means ____.|to provide a place for|to produce a change|to set up, start|host = يستضيف. و set up هي establish.
+#k
+A: Were people using computers in 1900? B: ____.|No, they weren't|No, they were|No, he wasn't|people جمع فالجواب they، وبعد No لازم نفي: weren't.
+I ____ a neighbor from Ghana who is also my friend.|have|had|has|جار عندي الحين (is my friend)، و I تاخذ have.
+When I ____ for this scholarship, I knew it was a great opportunity.|applied|apply|applying|knew ماضي، فالفعل اللي معها ماضي: applied.
+The dorms are places that ____ new students settle into life in the UK.|help|are help|are helping|حقيقة عامة و places جمع: help بدون s.
+The family was eating lunch when a visitor ____ at the house.|arrived|was arriving|arrives|الحدث القصير بعد when: ماضي بسيط.
+Ahmed has a part-time job on Saturdays, but he ____ today.|isn't working|isn't work|doesn't work|today وضع مؤقت غير العادة: مضارع مستمر منفي.
+I miss you, and sometimes I ____ really homesick.|feel|was felt|feeling|sometimes عادة، فمضارع بسيط.
+What ____ of my idea?|do you think|are you think|are you thinking|think بمعنى رأيك ما تاخذ ing: do you think.
+____ in your country in winter?|Does it snow|Is it snow|Does it snowing|عادة كل شتاء: Does + it + الفعل بأصله.
+The students were waiting for a bus when it ____ to rain.|started|was starting|starts|حدث قصير قطع الانتظار: ماضي بسيط.
+Noura ____ when the tsunami flooded the village.|was sleeping|slept|sleep|الحدث الطويل قبل when: was + ing.
+We heard the news about the Space Shuttle when it ____ launched.|was|is|be|heard ماضي، و it مفرد: was launched.
+Majid ____ at the trees when he saw a parrot.|was looking|was look|looked|الحدث الطويل: was + ing، وما ننسى ing.
+Dubai is part of the UAE, but it ____ as many oil reserves as Abu Dhabi.|doesn't have|isn't having|isn't have|have بمعنى يملك ما تاخذ ing: doesn't have.
+The moon ____ around Earth.|goes|is go|is going|حقيقة علمية ثابتة: مضارع بسيط.
+The people ____ when the earthquake happened.|were sleeping|sleep|slept|الحدث الطويل و The people جمع: were + ing.
+University life in Britain ____ very different from the way it is in Santo Domingo.|is|be|being|حقيقة، و life مفرد: is.
+I ____ lucky when I first arrived at the university.|was|am|be|arrived ماضي، فنقول was.
+A: Were you watching the football match on your smartphone? B: ____.|Yes, I was|Yes, it was|Yes, he was|السؤال عنك you، فالجواب I was.
+A: Was Neil Armstrong traveling in space in June 1963? B: ____.|No, he wasn't|No, he was|No, I wasn't|Neil رجال: he، وبعد No نفي: wasn't.
+The Romans were becoming a powerful nation when they ____ the Coliseum.|built|build|were build|بعد when هنا ماضي بسيط، وماضي build هو built.
+Currently, the number of immigrants in our country ____.|is increasing|is increase|increases|Currently = حاليًا، شي يتغير الحين: is + ing.
+I ____ the sun since I arrived.|haven't seen|hadn't see|didn't saw|since: مضارع تام haven't + التصريف الثالث.
+How's it going? I hope you are well and that you ____ too hard.|aren't working|don't working|aren't work|هالأيام، وضع مؤقت: aren't + ing.
+A: Was King Abdulaziz ruling the KSA in 1932? B: ____.|Yes, he was|No, he was|Yes, he wasn't|Yes مع الإثبات: he was.
+Fatima was going home when she ____ her friend, Nawal.|saw|was seeing|see|الحدث القصير بعد when: saw.
+In September 1971, my grandparents ____ their hometown in Greece.|left|leave|were leaving|تاريخ محدد وانتهى: ماضي بسيط.
+The scientists ____ the cause of the problem.|don't understand|aren't understand|aren't understanding|understand ما تاخذ ing: don't understand.
+It ____ winter here now.|is|be|was|now حاضر: is.
+Most international students ____ in dorms for the first year of study.|live|are live|living|عادة و students جمع: live.
+He ____ with his uncle until he can find his own place.|is living|lives|lived|until he can find = وضع مؤقت: مضارع مستمر.
+The water ____. Please turn it off.|is boiling|boils|boil|يصير الحين: is + ing.
+We ____ the year the first Grand Prix took place in Dubai.|don't remember|aren't remembering|aren't remember|remember ما تاخذ ing: don't remember.
 @2
 #b
 animation|Children love ____ films such as cartoons.||qualification|showroom
@@ -216,6 +278,62 @@ Workers ____ are reliable get better jobs.|who|which|whose|Workers أشخاص: w
 While I was cooking, my brothers ____ the table.|were setting|was setting|are setting|حدثين مع بعض في الماضي، و my brothers جمع: were + ing.
 Ali ____ English lessons because he wants to be a tour guide.|has been taking|have been taking|been taking|Ali مفرد: has، وما نترك has قبل been.
 ____ your friend ever ____ a job interview?|Has / had|Have / had|Has / have|your friend مفرد: Has، وبعدها التصريف الثالث had.
+I ____ five messages since this morning.|have sent|have been sending|am sending|five messages عدد: المضارع التام بدون ing، حتى مع since.
+Sami ____ his homework since four o'clock. He is still busy.|has been doing|has done|is doing|مدة ولسّا ما خلص: has been + ing.
+I ____ Omar since 2020.|have known|have been knowing|know|know ما تقبل ing، حتى مع المدة.
+#o
+Someone who is "creative" is ____.|good at coming up with new ideas|always on time|very quiet|creative = مبدع.
+"Initiative" means ____.|taking action without being told|working well with others|being honest and truthful|initiative = المبادرة، تسوي الشي بدون ما أحد يقول لك.
+Someone with good "skills" is ____.|able to do something well|always late|lazy|skills = مهارات.
+"Honesty" is ____.|being truthful and reliable|being unkind|being lazy|honesty = الأمانة والصدق.
+An "intelligent" person is ____.|smart and knowledgeable|stupid|lazy|intelligent = ذكي.
+A "reliable" person is ____.|always on time and can be counted on|untrustworthy|lazy|reliable = يُعتمد عليه.
+"To talk someone out of it" means ____.|to convince them to do something different|to say an event was positive|to be very bored|يقنعه إنه ما يسويه.
+"Integrity" means ____.|being honest and having strong moral principles|being lazy|being dishonest|integrity = النزاهة.
+A "hardworking" person ____.|puts in a lot of effort|is always lazy|never finishes their work|hardworking = مجتهد.
+Someone who is "organized" is ____.|good at keeping things tidy and planned|messy|lazy|organized = منظم.
+Someone who is "sociable" ____.|enjoys spending time with others|is shy|is quiet|sociable = اجتماعي.
+A person with a good "work ethic" is ____.|always on time and hardworking|always complaining|a person who never finishes work|work ethic = أخلاقيات العمل.
+"Day after day" and "day in and day out" mean ____.|following the same pattern|very bored|changing every day|كل يوم نفس الشي.
+"Bored to death" means ____.|very bored|very sick|very afraid|طفشان مرة، مو معناها موت.
+"Luckily" is used to say that an event was ____.|positive|boring|difficult|luckily = لحسن الحظ، شي إيجابي.
+A person who is "efficient" ____.|works quickly and well|is always late|is lazy|efficient = كفء، يشتغل بسرعة وإتقان.
+"Teamwork" is about ____.|working together with others|working alone|being a leader|teamwork = العمل الجماعي.
+Someone who is "friendly" is ____.|kind and welcoming|shy|angry|friendly = ودود.
+#k
+Adnan ____ books for years, but he hasn't received an award yet.|has been writing|has write|has been write|for years مدة: has + been + ing.
+The actor ____ was playing the lead role was very funny.|who|which|where|actor شخص: who.
+I ____ this book for three weeks.|have been using|have use|have been use|مدة: have + been + ing.
+He's good at ____ computers.|using|use|used|بعد حرف الجر at: ing.
+The products ____ they launched this week are selling well.|which|who|where|products أشياء: which.
+Adnan is a bus driver. He ____ a city bus.|drives|drive|driving|وظيفته كل يوم و He: drives.
+I ____ English for six years.|have been studying|have been study|have study|for six years مدة: have + been + ing.
+My father ____ at many different jobs during his career.|has worked|has been working|has been work|many jobs عدد: has worked بدون ing.
+Fahd likes to play tennis ____ his free time.|in|at|on|in his free time، احفظها كذا.
+Isn't that the book ____ you were reading last week?|which|who|where|book شي: which.
+How long ____?|have you been skating|have you skating|have you been skate|How long مدة: have you been + ing.
+It was raining while Yahya ____ the car.|was washing|was wash|washed|while حدثين مع بعض: was + ing.
+The new driver ____ started work yesterday is very quiet.|who|which|where|driver شخص: who.
+That isn't the job ____ he applied for.|which|who|whose|job شي: which.
+I ____ a job for three months, and I still haven't found one.|have been looking for|have looking for|have been look for|مدة ولسّا يدور: have + been + ing.
+The people were talking while they ____ for a bus.|were waiting|were wait|waited|while مع they: were + ing.
+Fatima was talking on her cell phone while she ____.|was shopping|shopped|was shopped|while حدثين مع بعض: was + ing.
+She's not interested in ____ in the computer industry.|working|worked|work|بعد حرف الجر in: ing.
+Ahmed works ____ weekdays.|on|at|in|الأيام و weekdays مع on.
+What ____ your uncle ____? He's a writer.|does / do|do / does|is / do|your uncle مفرد: does، وبعدها الفعل بأصله do.
+Ahmed is a teacher. He ____ in a high school.|teaches|teaching|teach|He مع مضارع بسيط: teaches (نضيف es).
+I ____ six books.|have lost|have been lose|have been losing|six books عدد: have + التصريف الثالث lost.
+Faisal was listening to the radio while he ____.|was studying|studied|was study|while حدثين مع بعض: was + ing.
+I'd like to introduce you to the person ____ organized the conference.|who|which|whose|person شخص: who.
+Hameed is a journalist. He ____ for a newspaper.|works|working|work|He مع وظيفة دايمة: works.
+I'm not very good at ____ in public.|speaking|spoke|speak|بعد حرف الجر at: ing.
+Where ____ Omar and Ali ____? They work in a hospital.|do / work|does / works|are / work|Omar and Ali جمع: do، والفعل بأصله.
+Fahd is a pilot. He ____ planes.|flies|flying|fly|fly مع He تصير flies (y تنقلب ies).
+How long ____ at it?|have you been working|have you working|have you been work|How long مدة: have you been + ing.
+I ____ three teachers.|have had|have have|have been having|three عدد، والتصريف الثالث لـ have هو had.
+Adnan works ____ night.|at|in|on|نقول at night. أما morning و evening فمع in the.
+How many pages of that book ____?|have you read|have you been reading|have you been read|How many عدد: have you + التصريف الثالث.
+They're interested in ____ outdoors.|working|worked|work|بعد حرف الجر in: ing.
 @3
 #b
 appliance|A dishwasher is a useful kitchen ____.||character|novel
@@ -311,6 +429,7 @@ Why don't we ____ to Taif?|travel|to travel|travelling|بعد Why don't we ال�
 ____ are you going to do in the summer? – I'll take an English course.|What|When|Where|الجواب عن الشي اللي بيسويه (ياخذ دورة) مو عن وقت ولا مكان، فالسؤال بـ What.
 It isn't a good idea, ____ it?|is|isn't|does|الجملة منفية بـ isn't، فالذيل مثبت: is.
 Omar ____ for Riyadh tomorrow in the morning.|is leaving|leave|left|tomorrow وخطة مرتّبة: مضارع مستمر، و Omar مفرد فياخذ is.
+____ will you go next week? To Jeddah.|Where|How|When|الجواب مكان (To Jeddah)، فالسؤال بـ Where. و next week موجودة أصلًا في السؤال، فمو When.
 @4
 #b
 brick|The workers used red ____ to build the wall.|bricks|pedals|legends
@@ -400,6 +519,82 @@ This isn't my jacket. It's ____.|hers|her|she|بدون اسم بعدها: hers.
 ____ car is that? It's my uncle's.|Whose|Who|Who's|نسأل عن المالك: Whose. أما Who's فهي Who is.
 These shoes are old. I want new ____.|ones|one|them|shoes جمع: ones.
 The tea is ____ hot. I can't drink it.|too|enough|to|too قبل الصفة معناها زيادة عن الحد.
+#o
+A ____ device works without wires.|wireless|classic|rechargeable|wire + less = بدون سلك.
+You push the ____ with your feet to make a bicycle move.|pedals|bricks|frames|pedals = دواسات.
+This racing bicycle has a very light ____.|frame|legend|brick|frame = هيكل.
+With a new car, you can ____ it to have exactly what you want.|customize|launch|admire|customize = يعدله على ذوقه.
+Imad saw a small, ____ car that he liked.|compact|bulky|classic|small تدلك: compact = صغير ومضغوط. و bulky عكسها.
+My internet service ____ gives me fast internet at home.|provider|legend|triumph|provider = مزوّد الخدمة.
+"Bulky" means ____.|big and difficult to carry|clean and new|small and light|bulky = ضخم ويصعب حمله.
+The car would provide a very ____ ride.|smooth|precious|bulky|smooth ride = قيادة ناعمة ومريحة.
+The company spent a ____ amount of money on advertising.|substantial|portable|wireless|substantial = كبير، كمية كبيرة.
+Solar power is a ____ source of energy.|renewable|surgical|bulky|renewable = متجدد، ما يخلص.
+"What are you up to?" means ____?|What are you doing now|Where are you from|How old are you|يعني وش تسوي الحين؟
+This phone is a ____ of a camera, a computer, and a music player.|combination|provider|triumph|combination = مزيج من أشياء.
+The car was called a ____ and it would never go out of style.|classic|compact|hybrid|never go out of style = ما يبطل، فهو classic.
+The company will ____ a survey to find out what customers want.|conduct|opt|triumph|conduct a survey = يسوي استبيان. احفظها مع بعض.
+Many buyers ____ for a smaller car to save money.|opt|conduct|devise|opt for = يختار. لاحظ for بعدها.
+Hybrid cars use less ____ than regular cars.|fuel|brick|legend|fuel = وقود.
+I take my ____ speaker everywhere I go.|portable|surgical|substantial|everywhere I go = ينحمل، portable.
+The new electric car was a ____. Everyone wanted to buy it.|triumph|pedal|brick|triumph = نجاح كبير.
+The ad listed all the ____ that came with the car.|options|scents|tombs|options = خيارات وإضافات.
+The doctor wore ____ gloves during the operation.|surgical|bulky|renewable|surgical = جراحي.
+The old house was built with red ____.|bricks|legends|pedals|bricks = طوب.
+"What on earth...?" is an expression used to ____.|show surprise when asking a question|agree with someone|say goodbye|تعبير استغراب: وش ذا بالله؟
+This classic car is a ____. People still talk about it after fifty years.|legend|provider|pedal|legend = أسطورة.
+Engineers ____ a new way to make cars use less fuel.|devised|opted|conducted|devise = يبتكر طريقة. و opt لازم معها for.
+#k
+Ask and answer about the sculptures (far): ____|What are those? They're sculptures.|What is those? It's sculptures.|What are that? They're sculptures.|بعيد وجمع: those مع are و they're.
+When the tomb of Tutankhamen ____ in the 1920s, there was still an odor of perfume.|was opened|is opened|opened|القبر ما فتح نفسه والوقت ماضي: was opened.
+Omar: ____ blue bicycle is this?|Whose|Who|Who's|نسأل عن المالك وبعدها اسم: Whose.
+Mom: Which socks are yours? Hameed: The black ____.|ones|one|it|socks جمع: ones.
+A: Is that your car? B: Yes, it's ____. My wife and I bought it last year.|ours|our|theirs|My wife and I = نحن، وبدون اسم بعدها: ours.
+Apple juice is ____ orange juice.|as healthy as|as healthy than|as healthier as|as + الصفة بأصلها + as.
+Mom: And this football kit... ____ does this belong to?|Who|Whose|Who's|مع belong to نقول Who. و Whose لازم بعدها اسم.
+Robert Wadlow was 2.71 meters tall. Headline: The ____ man.|tallest|taller|most tall|تفضيل وصفة قصيرة: the tallest.
+This restaurant food doesn't ____ like home cooking, but it's OK.|taste|sound|hear|الأكل نذوقه: taste. وبعد doesn't بدون s.
+In the past, bikes ____ by many people to go to work.|were used|are used|used|In the past ماضي، و bikes جمع، ومعها by: were used.
+____ like a rose with our new Spring Flower perfume.|Smell|Sound|Taste|عطر = Smell.
+The compact car is ____ the sports car.|not as expensive as|not expensive as|as not expensive as|not تجي قبل as الأولى: not as ... as.
+Mom: Is this your hat? Hameed: No. That's ____ small for me.|too|enough|so much|too قبل الصفة: صغيرة زيادة عن الحد.
+____ is Hashim. He's ____ engineer.|This / an|These / a|This / a|شخص واحد: This، و engineer تبدأ بصوت علة: an.
+In the future, even more time and money ____ on advertising.|will be spent|are spent|will spend|مستقبل مجهول: will be + التصريف الثالث.
+This new doorbell ____ just like a parrot.|sounds|looks|tastes|الجرس نسمعه: sounds.
+SPARKLE makes your teeth ____ and ____ than ever.|cleaner / brighter|more clean / more bright|cleanest / brightest|than مقارنة، وصفات قصيرة: er.
+He wants to sell him the car that's ____, but he wants to buy the car that's ____.|more expensive / cheaper|cheaper / more expensive|most expensive / cheapest|البايع يبي الأغلى والمشتري يبي الأرخص، والمقارنة بين اثنين.
+For some time now, many questions ____ about the effects of advertising.|have been asked|are ask|were asking|For some time now للحين، والأسئلة تُسأل: have been asked.
+FINGER-TIP, the ____ of all wireless hand-held devices.|most reliable|reliablest|more reliable|the ... of all تفضيل، وصفة طويلة: most.
+Sometimes Thai food is ____ Mexican food.|as hot as|as hot than|as hotter as|as + الصفة بأصلها + as.
+The first car ____ by Karl Benz in 1886.|was made|is made|made|by و 1886: ماضي مجهول was made.
+Which bike is yours? Greg: That big black ____ near the wall.|one|ones|it|bike مفرد: one.
+Famous perfumes ____ by the French for many years.|have been produced|are produce|were producing|for many years للحين، ومعها by: have been produced.
+Mom: Which socks are ____?|yours|your|you|بدون اسم بعدها: yours.
+In the future, smaller cars ____ by people.|will be driven|will drive|are driven|مستقبل مجهول: will be driven.
+Your parrot or cat will be and look ____ when it eats this food.|healthier|healthiest|more healthier|أصح من قبل: healthier. ولا نجمع more مع er.
+Greg: My friends had fast bikes. I didn't have a fast bike like ____.|theirs|them|their|يعني دراجاتهم، وبدون اسم بعدها: theirs.
+Titanic was more expensive to make than any other movie. Headline: The ____ movie.|most expensive|more expensive|expensivest|أغلى واحد وصفة طويلة: most expensive.
+Look at ____ cars! They're ____ American cars.|those / (no article)|that / an|those / an|cars جمع: those، والجمع ما ياخذ a أو an.
+Perfume ____ in Arabia, India, China, and Japan.|was worn|wore|was weared|مجهول، والتصريف الثالث لـ wear هو worn.
+Mom: ____ backpack is this?|Whose|Who's|Who|بعدها اسم backpack: Whose.
+Omar: Perhaps you'll win a race one day if you train hard ____.|enough|too|very|enough تجي بعد الكلمة: hard enough.
+Omar: Hey! That looks sporty ____ to be a racing bike.|enough|too|so|enough بعد الصفة وبعدها to: sporty enough to.
+Before a company launches its ads, the ads ____ to many people.|are shown|show|were shown|عادة حاضرة والإعلانات تُعرض: are shown.
+Hameed: The red ones aren't ____. I think they're Ali's.|mine|me|my|بدون اسم بعدها: mine.
+____ tablet is very light, and ____ laptops are heavy.|That / these|That / this|Those / this|tablet مفرد: That، و laptops جمع: these.
+You ____ just like my father and mother, but thanks for the advice, anyway.|sound|look|smell|advice نصيحة وكلام نسمعه: sound.
+____ like a professional. Wear a Valenziani suit.|Look|Sound|Smell|بدلة، يعني المظهر: Look.
+Greg: When I lived in the US, my friends rode ____ bikes in races.|their|theirs|there|بعدها اسم bikes: their. و there يعني هناك.
+I like this new fragrance. It ____ like roses.|smells|sounds|tastes|fragrance عطر: smells.
+Mohammed knows that water is ____ than soda, but he thinks that soda is ____ than water.|healthier / more refreshing|more refreshing / healthier|healthiest / most refreshing|الموية أصح، والمشروب الغازي ينعش أكثر برايه، و than مقارنة.
+You ____ like a business man with that new haircut.|look|sound|smell|قصة شعر نشوفها: look.
+A: Is that Mom's wallet? B: No, that isn't ____.|hers|her|she|بدون اسم بعدها: hers.
+Hameed: That's ____ football kit. I missed training on Saturday.|my|mine|me|بعدها اسم football kit: my.
+Perfumes ____ from flowers and many other pleasant-smelling substances.|are made|are making|make|حقيقة، والعطور تُصنع: are made.
+The mountains are ____ the beach.|not as warm as|not as warm than|not warmer as|not as + الصفة بأصلها + as.
+Bliss: The ____ fragrance for night and day.|most refreshing|refreshingest|more refreshing|The تفضيل، وصفة طويلة: most refreshing.
+A: Whose trousers are these? Are they ____, Ali?|yours|you're|your|بدون اسم بعدها: yours. و you're يعني you are.
+Our food is cooked in a restaurant, but it ____ like it is cooked at home!|tastes|hears|sounds|الأكل نذوقه: tastes.
 @5
 #b
 badge|Show your ____ to the guard so he can let you in.||risk|fog
@@ -512,6 +707,67 @@ The bank is ____ the school. You only need to cross the street.|across from|betw
 The mosque is next ____ my house.|to|from|of|next to = جنب.
 My uncle lives ____ Abha, ____ King Khalid Street.|in / on|on / in|at / in|المدينة مع in، والشارع مع on.
 Go straight and ____ left at the traffic light.|turn|turning|turns|وصف الطريق بصيغة الأمر: الفعل بأصله.
+#o
+Because I didn't turn off the electricity, I got an electric ____.|shock|knee pad|cut|electric shock = صعقة كهربائية.
+A bomb burst and damaged the building. To burst means ____.|to explode|to hurl|to challenge|burst = ينفجر = explode.
+After taking this medicine, you will recover quickly. To recover means ____.|to get better|to burst|to be sick|recover = يتعافى = get better.
+Before riding a bike, you should wear ____ for your head.|a helmet|an ankle|a kneepad|للراس: helmet خوذة. و kneepad للركبة.
+____ increases the risk of crashing and reduces the amount of time necessary to avoid a crash.|Speeding|Slowing down|A traffic situation|speeding = السرعة الزايدة.
+How did you ____ yourself? I tried to open a can with a sharp knife, so I was injured.|cut|turn off|avoid|sharp knife سكين حادة: cut.
+The little boy ____ his eye with a straw when he drank some juice.|poked|sprained|swerved|poke = ينغز، هنا نغز عينه بالمصاص.
+Tailgating, using rude gestures, and not obeying traffic signs are some characteristics of ____ drivers.|aggressive|tired|distracted|aggressive = عدواني، يلصق ويسوي حركات.
+The person who doesn't have hair on his head is called ____.|bald|chubby|flabby|bald = أصلع.
+Fahd has a cast on his leg because he ____ it when he played football.|broke|poked|skidded|cast = جبس، يعني كسرها: broke.
+Turki ____ his finger with a knife while he was preparing some food.|cut|fell off|hurled|سكين: cut. وماضيها نفسها cut.
+Driver ____ can happen when the driver doesn't get enough sleep and can lead to tiredness and drowsiness.|fatigue|distraction|aggression|fatigue = إرهاق، من قلة النوم.
+"Look at it this way" means ____.|there is a different way to think about something|there is an agreement|there is a similar way to think about something|يعني شوفها من زاوية ثانية.
+"Lucky day" means ____.|a day of good fortune|a day of sad fortune|a day of bad fortune|lucky = محظوظ، good fortune = حظ حلو.
+My neighbour had an accident. He hurt himself and was ____ badly.|injured|driven|saved|injured = انصاب.
+Majid rides his bike a lot. He rides safely because he always wears proper safety ____.|equipment|skateboarders|injuries|safety equipment = معدات السلامة.
+Sultan fell down and ____ his ankle.|sprained|skidded|swallowed|sprain = يلوي، وتجي مع ankle الكاحل.
+I swerved the car to ____ a crash.|avoid|distract|tailgate|avoid = يتفادى.
+He hurled a stone. To hurl means ____.|to throw with a great force|to get something|to fight against|hurl = يرمي بقوة.
+I guess you're going to get the best mark. "I guess" is used to show that ____.|you are not totally sure when you say something|you are completely sure|you are certain about something|I guess = أظن، يعني مو متأكد مية بالمية.
+To weave through means ____.|to move through something by turning and avoiding|to explode|to get better|weave through = يتنقل بين الأشياء يمين ويسار.
+Heavy rains, high winds, and sandstorms are examples of ____.|bad weather|good weather|ideal weather|أمطار قوية وعواصف: bad weather.
+____ drivers don't pay attention, take their eyes off the road and use cell phones.|Distracted|Aggressive|Tired|distracted = مشتّت، يلهى بالجوال.
+"Stuck in" means ____.|caught and unable to move out|injured and unable to sleep|recovered and able to leave|stuck in = عالق.
+There was a car accident, but luckily, nobody was ____.|injured|tailgated|avoided|luckily لحسن الحظ محد انصاب: injured.
+My brother touched the hot pot while cooking and ____ his hand.|burned|poked|crashed|hot حار: burned حرق.
+My friend ____ me to win the game.|challenged|burst|won|challenge = يتحدى.
+It is very important for drivers to ____ safety rules.|obey|ride|avoid|obey rules = يلتزم بالقوانين.
+I ____ myself when I fell off my bike.|hurt|rode|wore|hurt myself = عوّرت نفسي. وماضيها نفسها hurt.
+#k
+The students are doing the exercises by ____.|themselves|ourselves|they|The students = they، ومنها themselves.
+The park is ____ from the mosque.|across|between|next to|بعدها from: across from = مقابل.
+The bank is ____ the stadium and the hotel.|between|on|in|بين شيئين بينهم and: between.
+He rides his motorbike ____.|carefully|careful|care|نوصف الفعل rides: ظرف آخره ly.
+A: I have been to Dubai. B: ____ I.|So have|Neither have|So do|مثبتة و have: So have I.
+A: I have never eaten Japanese food. B: ____ I.|Neither have|So have|Neither do|never تخليها منفية، والمساعد have: Neither have I.
+Nawaf can run ____.|fast|fasting|fastest|fast ظرفها نفسها fast، ما نضيف ly.
+He speaks English ____.|well|best|good|نوصف الفعل speaks: well. و good للأسماء.
+Most accidents happen ____ people don't pay attention.|because|to|so|بعدها السبب: because.
+A: I will take an English course. B: ____ I.|So will|So do|Neither will|مثبتة و will: So will I.
+The airport is ____ from the city.|far|between|next|far from = بعيد عن.
+My house is ____ First Avenue.|on|in|between|مع اسم الشارع: on.
+Where is the grocery? ____ straight and you will see it on your right.|Go|Turn|Take|Go straight = امش سيده.
+Take a ____ at the end of this street.|left|straight|direction|Take a left = لف يسار.
+I can fix the computer ____.|myself|me|my|I ومنها myself: بنفسي.
+You must ____ the rules.|follow|following|to follow|بعد must الفعل بأصله بدون to.
+He drives ____.|slowly|slowness|slow|نوصف الفعل drives: slowly.
+He looked at ____ in the mirror.|himself|myself|he|He ومنها himself.
+The pharmacy is ____ to the bookstore.|next|across|far|بعدها to: next to = جنب.
+A: My friend got a good mark. B: ____ I.|So did|So do|Neither did|got ماضي ومثبتة: So did I.
+A: I can play tennis. B: ____ I.|So can|So do|Neither can|مثبتة و can: So can I.
+A: I had not finished the project by the evening. B: ____ I.|Neither had|Neither hadn't|Neither did|منفية و had: Neither had I. و Neither فيها النفي، ما نضيف not.
+The museum is ____ the mall.|near|far|between|near ما تحتاج شي بعدها. و far لازم معها from.
+A: I won't be able to travel. B: ____ I.|Neither will|Neither won't|Neither do|won't = will not: Neither will I.
+A: I very seldom watch basketball matches. B: ____ I.|Neither do|So did|Neither don't|seldom = نادراً، تنحسب منفية: Neither do I.
+I ate too much at dinner, ____ I have a stomachache.|so|because|in order to|بعدها النتيجة: so.
+You should ____ unhealthy food.|not eat|not to eat|not eating|should not والفعل بأصله بدون to.
+A: I read English a lot. B: ____ I.|So do|Neither do|So am|مضارع بسيط ومثبت: So do I.
+A: I am very excited. B: ____ I.|So am|So do|Neither am|مثبتة و am: So am I.
+A: I didn't meet Hamad last night. B: ____ I.|Neither did|So did|Neither didn't|منفية بـ didn't: Neither did I.
 @6
 #b
 anorexia|____ is an eating disorder that makes people avoid food.|Anorexia|Fitness|Well-being
@@ -610,6 +866,64 @@ What ____ you do when you have a cold?|do|are|does|سؤال عن عادة مع y
 My brother ____ in bed when he has the flu.|stays|stay|staying|عادة و My brother مفرد: stays.
 How do you feel when you ____ hard?|exercise|exercised|exercises|when مع عادة، و you بدون s.
 She feels sick when she ____ too much chocolate.|eats|eat|ate|she مع المضارع البسيط: eats.
+#o
+"To be honest" is an expression used to make ____.|a statement stronger|a statement clearer|a statement weaker|to be honest = بصراحة، تقوّي كلامك.
+To turn down means ____.|to refuse|to accept|to stop doing|turn down = يرفض = refuse.
+Younger people tend to eat more junk food because of ____ pressure.|peer|health|fitness|peer pressure = ضغط الأصحاب. احفظها مع بعض.
+I feel too bad and ____ when I don't sleep very well.|tired|strong|relaxed|ما نام زين: tired تعبان.
+What do you do when you are stressed? ____.|I stay in bed and relax|I use a skin cream|I take cough syrup|stressed = مضغوط، وحلها الراحة relax.
+Feeling depressed means ____.|feeling down|feeling excited|amazed|depressed = مكتئب = feeling down.
+I never eat too much, but when I see a fast food restaurant, something comes over me and I ____ control.|lose|keep|stay|lose control = أفقد السيطرة.
+Some people avoid food in order to ____ their weight.|keep down|put off|turn down|keep down = يخليه منخفض، هنا الوزن.
+____ means an eating disorder that affects people's appetite.|Anorexia|Fitness|Nutrition|anorexia = فقدان الشهية.
+I ____ if I have a rash on my arm.|use a skin cream|take cough syrup|take an ear drop|rash = طفح جلدي، وله كريم skin cream.
+I can't ____ a burger and fries, especially when I have exams. I immediately order.|turn down|tend to|keep fit|ما أقدر أرفض: turn down.
+I feel ____ when I have a painful headache.|terrible|happy|great|painful headache = صداع مؤلم: terrible سيئ مرة.
+To stay healthy, ____ from fast food and exercise.|stay away|turn down|tend to|stay away from = ابتعد عن. لاحظ from.
+To put off means to ____.|postpone|stop doing|refuse|put off = يأجّل = postpone.
+____ means being in good physical condition, healthy and strong.|Fitness|Anorexia|Safety|fitness = اللياقة.
+I ____ warm milk when I have a sore throat.|drink|relax|stay|milk نشربه: drink. و sore throat = التهاب حلق.
+If you have a problem, it's better to know who to ____ for help.|turn to|keep down|turn down|turn to someone for help = يلجأ لأحد.
+To be healthy and strong, you should ____ carbohydrates and fat.|avoid|lose|look for|avoid = يتجنب.
+In order to keep ____, you have to eat well, sleep well and exercise.|fit|stressed|fat|keep fit = يحافظ على لياقته.
+If you have a cold, you need to ____.|take some aspirin|take eye drops|use a skin cream|cold = زكام. القطرة للعين والكريم للجلد.
+To put up with means ____.|to accept a bad situation|to accept a good situation|to refuse a bad situation|put up with = يتحمل شي سيئ.
+To give up means to ____.|stop doing|begin|discard|give up = يترك، يوقف = stop doing.
+How do you ____ when you exercise? Happy.|feel|use|take|الجواب Happy شعور: feel.
+When I have the flu, I ____ medicine.|take|stay|treat|take medicine = ياخذ دوا.
+To throw away means ____.|to discard|to start|to postpone|throw away = يرمي = discard.
+To get along with means to ____.|be friendly|be naughty|be shy|get along with = علاقته زينة مع = be friendly.
+My friends say I am selfish and I am ____ for myself.|looking out|seeing out|looking at|look out for = يهتم بمصلحة. selfish = أناني.
+A: What is the matter? B: I am feeling ____ because of the exam pressure and everyone's calling me all the time. I don't feel well.|down|happy|excited|feeling down = متضايق.
+When people start ordering burgers and fries, I start getting ____ and end up ordering.|hungry|satisfied|fit|get hungry = يجوع.
+To take up means ____.|to begin|to be friendly|to accept|take up = يبدأ هواية أو رياضة = begin.
+Thank you for your offer, but I have to ____ down your help. I don't need it.|turn|look|put|turn down = يرفض.
+#k
+What do you do ____ you have a backache?|when|what|why|when = لما، إذا صار.
+They could ____ it.|try|trying|to try|بعد could الفعل بأصله.
+I don't eat ____ vegetables.|many|much|a little|vegetables جمع ينعد: many.
+I don't exercise ____ here.|much|many|a few|مع الفعل نقول much: ما أتمرن كثير.
+I can't put ____ with my boss.|up|on|over|put up with = يتحمل.
+We might ____.|travel|travelled|to travel|بعد might الفعل بأصله.
+We ____ to study.|ought|should|had better|الوحيدة اللي بعدها to هي ought.
+I get along easily ____ my new classmate.|with|away|to|get along with = يتوافق مع.
+You need to give ____ eating sweets to be healthy.|up|off|out|give up = يترك.
+We had ____ waste our time.|better not|not better|better not to|had better not والفعل بأصله بدون to.
+You were eating ____ of junk food.|lots|lot|many|lots of أو a lot of. و lot لحالها بدون a غلط.
+You should ____ healthy food.|eat|eating|to eat|بعد should الفعل بأصله.
+I did lose ____ kilos.|a few|a little|much|kilos جمع ينعد: a few.
+You had better ____ a doctor.|see|to see|seeing|بعد had better الفعل بأصله.
+How ____ do you go running? Every day.|often|a few|many|Every day جواب عن كم مرة: How often.
+I need to clean my closet and throw ____ a lot of old clothes.|away|up|off|throw away = يرمي.
+I will ____ up a sport like jogging.|take|throw|get along|take up = يبدأ رياضة.
+We have ____ chances to do the exercises.|a few|much|lots|chances جمع: a few. و lots لازم معها of.
+You ought ____ sleep in the class.|not to|no to|to not|النفي: ought not to.
+Can we ____ off our meeting until next week?|put|give|take|put off = يأجّل.
+How ____ money do you have?|much|many|little|money ما ينعد: How much.
+I have an appointment, but I will put ____.|it off|it's off|off it|الضمير it يجي بالنص: put it off.
+How ____ cars are there?|many|much|a few|cars جمع: How many.
+There is ____ sugar.|a little|a few|a lot|sugar ما ينعد: a little. و a lot لازم معها of.
+I eat a ____ of fruit.|lot|much|few|a lot of = كثير من.
 `;
 const BANK = {}; // unit -> [{id,type,q,opts,why}]; the first option is the right one
 { let u,t,i;
@@ -621,7 +935,7 @@ const BANK = {}; // unit -> [{id,type,q,opts,why}]; the first option is the righ
       b={id:`${u}b:${p[0]}`,q:p[1],opts:[p[2]||p[0],p[3],p[4]],word:p[0],ar:w&&w.ar}; }
     else if (t==='t') b={id:`${u}t:${p[0]}`,q:p[2],opts:[p[3]||p[0],p[4],p[5]],word:p[0],ar:p[1]};
     else b={id:`${u}${t}${i++}`,q:p[0],opts:[p[1],p[2],p[3]],why:p[4]};
-    b.type = t==='b'||t==='t' ? 'v' : t==='r' ? 'r' : 'g';
+    b.type = t==='b'||t==='t' ? 'v' : t==='o'||t==='k'||t==='r'&&u==='3' ? 'r' : t==='r' ? 's' : 'g';
     if (!b.why) b.why = '`'+b.word+'` = '+b.ar+'.';
     BANK[u].push(b);
   } }
