@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الطلائعيات بالتفصيل</title>
+<script src="../bridge.js"></script>
+<link rel="stylesheet" href="../app.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marhey:wght@600;700&family=Readex+Pro:wght@400;500;600;700&family=STIX+Two+Text:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#06211f);--ink:light-dark(#06312c,#dff7f0);--mut:light-dark(#46706a,#93bfb6);--blue:light-dark(#0b6b5d,#5fd9bf);--fill:#0b6b5d;--red:light-dark(#c4204c,#ff8fab);--g:light-dark(#c5e6dd,#17443f);--soft:light-dark(#e3f6f0,#0c322e);--ok:light-dark(#0a7440,#6fe0a4);--okb:light-dark(#d9f5e4,#0f3a2a);--nob:light-dark(#ffe1e8,#4a1626)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+body,.cond th,.cond td{font-family:"Readex Pro",Tahoma,sans-serif}body{font-size:17px}h1,h2{font-family:Marhey,"Readex Pro",sans-serif;font-weight:700}
+.btn,.seg button,.dots button{border-radius:30px}.opts button,.srch,.bar textarea,.why,.trap,.msg{border-radius:18px}
+.figbox,.wid{background:var(--soft);border:0;border-radius:28px}.say{background:none;font-size:17px;margin:10px 0 12px}
+.tt{border-radius:14px;overflow:hidden}.cond th,.cond td{font-size:14px;padding:9px 5px}.figbox:has(table){padding:8px;overflow-x:auto}
+.trap{background:#ffc94d;color:#2b1d00}.stp{background:var(--fill);color:#fff;padding:8px 14px;border-radius:20px;font-weight:600;font-size:15px}
+.bf{display:block;width:100%;max-width:480px;margin:auto;direction:ltr}.bf text{font:600 15px "Readex Pro",Tahoma,sans-serif;fill:var(--ink);direction:rtl}.bf .s{font-size:13px;font-weight:500}.bf .b{font-size:16px;font-weight:700}
+.dish{fill:var(--bg);stroke:var(--g);stroke-width:4}.ar{stroke:var(--ink);stroke-width:3}.ring{stroke:var(--blue);stroke-width:4;opacity:.5}.dsh{stroke-dasharray:5 7}
+.pin{cursor:pointer;outline:none}.pin .pc{fill:#06312c;stroke:#fff;stroke-width:2.5}.pin .pn{fill:#fff;font-size:13px}.pin.on .pc,.pin:focus-visible .pc{fill:#c4204c;r:16px}.pin.on .pn{font-size:16px}.pin.y .pc{fill:#0a7440}
+.st{cursor:pointer}.st circle{fill:var(--bg);stroke:var(--blue);stroke-width:3}.st.on circle{fill:#c4204c;stroke:#c4204c}.st.on text{fill:#fff}
+.pl{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.pl button{min-height:44px;border:2px solid var(--g);border-radius:30px;background:var(--bg);padding:4px 14px 4px 14px;font-weight:600;font-size:15px;display:flex;gap:8px;align-items:center}.pl [aria-pressed=true]{background:#c4204c;border-color:#c4204c;color:#fff}
+.spin0{transform:translate(180px,85px)}.spin2{animation:go2 6s linear infinite}.spin1{animation:go1 6s linear infinite}
+@keyframes go1{0%{transform:translate(40px,85px)}100%{transform:translate(320px,85px)}}
+@keyframes go2{0%{transform:translate(40px,85px) rotate(0)}12.5%{transform:translate(75px,60px) rotate(180deg)}37.5%{transform:translate(145px,110px) rotate(540deg)}62.5%{transform:translate(215px,60px) rotate(900deg)}87.5%{transform:translate(285px,110px) rotate(1260deg)}100%{transform:translate(320px,85px) rotate(1440deg)}}
+.law{grid-template-columns:minmax(0,1fr)}.law>span{display:none}
+.org{display:block;width:100%;height:100%}.who{width:150px;height:150px;margin:auto;border-radius:50%;background:var(--bg);padding:16px}
+.lh{display:flex;gap:14px;align-items:center}.lh .org{flex:none;width:78px;height:78px;border-radius:50%;background:var(--soft);padding:9px}
+nav{position:sticky;top:0;z-index:5;background:#06403a;color:#fff}
+nav div{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;max-width:860px;margin:auto;padding:7px 12px}
+nav a{flex:none;color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:6px 15px;border-radius:22px;min-height:44px;display:flex;align-items:center}
+nav a[aria-current]{background:#ffc94d;color:#2b1d00}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs></svg>
+<nav aria-label="أقسام الأحياء"><div id="nav"><a href="#back">كل الأحياء</a><a href="#home">الفصل الرابع</a><a href="#lab">أجزاء الخلية</a><a href="#who">مين أنا؟</a><a href="#why">علّل</a><a href="#cmp">قارن</a><a href="#drill">تدريب بدون نهاية</a><a href="#exam">اختبار</a><a href="#laws">المصطلحات</a><a href="#mistakes">أخطائي</a><a href="#night">ليلة الاختبار</a></div></nav>
+<main id="home">
+<style>
+.hero{background:#0b6b5d;color:#fff;overflow:hidden}
+.hero .in{max-width:860px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:20px;padding:22px 18px}
+.hero h1{font-size:clamp(38px,8vw,64px);line-height:1.25}.hero p{margin:4px 0 16px;font-size:17px}.hero .btn{background:#ffc94d;color:#2b1d00}
+.lens{width:100%;max-width:400px;aspect-ratio:1;border-radius:50%;background:#d9f7ec;border:14px solid #06312c;box-shadow:0 0 0 6px #ffc94d;position:relative;overflow:hidden;justify-self:center;margin:8px}
+.lens svg{position:absolute;width:var(--s);height:var(--s);left:var(--x);top:var(--y);animation:dr var(--t) ease-in-out infinite alternate}
+@keyframes dr{from{transform:translate(-6%,-8%) rotate(-7deg)}to{transform:translate(12%,10%) rotate(9deg)}}
+.ch{padding-block:30px 6px}.ch header{display:flex;align-items:center;gap:12px;margin-bottom:18px}.ch header b{display:none}.ch h2{font-size:25px}.ch small{font-size:15px;color:var(--mut)}
+.ls{display:grid;grid-template-columns:repeat(auto-fill,minmax(138px,1fr));gap:22px 14px}
+.ls a{position:relative;color:var(--ink);text-decoration:none;font-weight:600;font-size:16px;line-height:1.45;text-align:center}
+.ls .org{height:auto;aspect-ratio:1;border-radius:50%;background:var(--soft);border:5px solid var(--g);padding:14%;margin-bottom:10px;transition:border-color .15s}.ls a:hover .org{border-color:var(--blue)}
+.ls .m{display:none}.ls i{position:absolute;top:6px;inset-inline-start:10px;width:26px;height:26px;border-radius:50%;border:4px solid var(--bg);background:var(--g)}
+.ls i.half{background:#ffc94d}.ls i.done{background:var(--ok)}.ls a:has(.done) .org{border-color:var(--ok)}
+@media(max-width:560px){.hero .in{gap:10px;padding:16px 14px}.lens{border-width:8px;box-shadow:0 0 0 4px #ffc94d}.ls{grid-template-columns:repeat(2,minmax(0,1fr))}.hero h1{font-size:31px}}
+</style>
+<section class="hero"><div class="in"><div><h1>الطلائعيات</h1><p id="cont"></p><a class="btn" id="go" href="#l-4-1">ابدأ</a></div><div class="lens" id="lens" aria-hidden="true"></div></div></section>
+<div class="w" id="chs"></div>
+</main>
+<main id="page" hidden>
+<style>
+.card{border-radius:28px;background:var(--soft);padding:22px;margin-bottom:14px}.card h2{font-size:22px;margin-bottom:14px}.card p{font-size:18px;margin-bottom:14px}
+.clue{list-style:none;margin:0 0 16px;padding:0;font-size:20px;font-weight:600}.clue li{padding:8px 0;border-top:1px solid var(--g)}
+.wh{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.wh button{border:4px solid var(--g);border-radius:24px;background:var(--bg);padding:12px 6px;font-weight:600;font-size:15px}.wh .org{height:84px}.wh .y{border-color:var(--ok);background:var(--okb)}.wh .n{border-color:var(--red);background:var(--nob)}
+@media(max-width:560px){.wh{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ct td button{width:100%;min-height:44px;border:0;border-radius:12px;background:var(--fill);color:#fff;font-weight:600;font-size:14px}
+</style>
+<div class="body w" id="pb"></div>
+</main>
+<script src="../math/figs.js"></script><script src="data1.js"></script><script src="data2.js"></script><script src="figs.js"></script>
+<script>const CFG={id:'proto',per:12,key:'mw-proto-1',from:'من شرح أستاذك',unit:'الجزء',all:'الفصل كامل',sum:'الفصل الرابع بالتفصيل: 11 درس من شرح أستاذك',icon:l=>org(l.o),laws:['كل مصطلح وتعريفه. غطّ التعريف وقله بصوتك.','ابحث: أهداب، سيليكا، أبواغ','المصطلحات'],drill:'أسئلة تتجدد من جداول المقارنة وأجزاء الخلية.',
+
+pages(PG,{F,shuf,$}){
+PG.why=b=>{let L=[],i=0,k=0;const go=()=>{b.innerHTML=`<h1>علّل</h1><p class="lead">قل السبب بصوتك أول، وبعدين اكشف الجواب. اللي ما عرفته يرجع لك.</p><div class="seg">${[0,...CH.map(c=>c.n)].map(n=>`<button data-c="${n}" aria-pressed="${n===k}">${n?'الجزء '+n:'الكل'}</button>`).join('')}</div>${i<L.length?`<div class="prog"><i style="width:${100*i/L.length}%"></i></div><div class="card"><h2>علّل: ${F(L[i][0])}</h2><div id="an"><button class="btn" data-r>اكشف الجواب</button></div></div>`:`<p class="score" dir="ltr">${L.length}</p><p class="txt">خلصتها كلها.</p><button class="btn" data-a>أعدها</button>`}`;
+ b.querySelector('.seg').onclick=e=>{const c=e.target.dataset.c;if(c!=null){k=+c;st()}};const r=b.querySelector('[data-r]'),a=b.querySelector('[data-a]');if(a)a.onclick=st;
+ if(r)r.onclick=()=>{$('an').innerHTML=`<p>${F(L[i][1])}</p><div class="row"><button class="btn" data-y>عرفتها</button><button class="btn alt" data-n>ما عرفتها</button></div>`;$('an').querySelector('[data-y]').onclick=()=>{i++;go()};$('an').querySelector('[data-n]').onclick=()=>{L.push(L[i]);i++;go()}}},
+ st=()=>{L=shuf(WHY.filter(w=>!k||w[2]===k));i=0;go()};st()};
+PG.lab=b=>{let k='para',i=-1,ok=0,n=0,quiz=0,L=[];const go=()=>{const c=CELL[k];b.innerHTML=`<h1>أجزاء الخلية</h1><p class="lead">اضغط الأرقام وتعلم، وبعدها اختبر نفسك.</p><div class="seg">${Object.entries(CELL).map(([x,c])=>`<button data-k="${x}" aria-pressed="${x===k}">${c.n}</button>`).join('')}</div>${quiz?`<div class="wid" data-on="1" id="lq">${cellSvg(k)}<p class="say" aria-live="polite" id="ls2"></p><div class="row" style="justify-content:center"><button class="btn alt" data-z="0">ارجع للشرح</button></div></div>`:`<div class="wid" data-w="cell" data-o="${k}"></div><button class="btn" data-z="1">اختبرني فيها</button>`}`;
+ b.querySelector('.seg').onclick=e=>{const x=e.target.dataset.k;if(x){k=x;quiz=0;go()}};b.querySelector('[data-z]').onclick=()=>{quiz^=1;L=shuf(c.p.map((_,i)=>i));n=L.length;i=ok=0;go()};
+ if(!quiz)return WID.mount(b);let miss=0;const e=$('lq'),s=$('ls2'),say=t=>s.innerHTML=(t||'')+(i<n?`وين <b>${c.p[L[i]][0]}</b>؟ (${i+1} من ${n})`:`خلصت. <b>${ok} من ${n}</b> من أول محاولة.`);tapKey(e);say();
+ e.onclick=x=>{const t=x.target.closest('.pin');if(!t||i>=n)return;if(+t.dataset.i===L[i]){t.classList.add('y');ok+=!miss;miss=0;const p=c.p[L[i]];i++;say(`صح. ${p[0]}: ${p[1]}.<br>`)}else{miss=1;say(`هذا <b>${c.p[t.dataset.i][0]}</b>. `)}}};go()};
+PG.who=b=>{let L=shuf(WHO),i=0,ok=0;const go=()=>{const w=L[i%L.length],o=shuf([w,...shuf(WHO.filter(x=>x!==w)).slice(0,3)]);let c=1,done=0;b.innerHTML=`<h1>مين أنا؟</h1><p class="lead">كل ما عرفته من تلميح أقل، أخذت نقاط أكثر. نقاطك: <b>${ok}</b></p><ul class="clue"></ul><div class="wh">${o.map((x,j)=>`<button data-j="${j}">${org(x[1])}${x[0]}</button>`).join('')}</div><div class="foot"><button class="btn alt" data-c>تلميح ثاني</button></div>`;
+ const cl=()=>{b.querySelector('.clue').innerHTML=w[2].slice(0,c).map(x=>`<li>${x}</li>`).join('');if(c>=3)b.querySelector('[data-c]')?.remove()};cl();b.querySelector('[data-c]').onclick=()=>{c++;cl()};
+ b.querySelector('.wh').onclick=e=>{const t=e.target.closest('button');if(!t||done)return;done=1;const y=o[t.dataset.j]===w;if(y)ok+=4-c;b.querySelectorAll('.wh button').forEach((x,j)=>{if(o[j]===w)x.className='y';else if(x===t)x.className='n'});const u=c;c=3;cl();b.querySelector('.foot').innerHTML=`<p class="txt" role="status" style="width:100%">${y?`صح عليك، ${4-u} نقاط.`:`أنا ${w[0]}.`}</p><button class="btn">التالي</button>`;b.querySelector('.foot button').onclick=()=>{i++;if(i%L.length===0)L=shuf(WHO);go()}}};go()};
+PG.cmp=b=>{let k=0,hide=0;const go=()=>{const c=CMP[k];b.innerHTML=`<h1>قارن</h1><p class="lead">اقرأ الجدول، وبعدها غطّه وتذكر كل خانة قبل ما تكشفها.</p><div class="seg">${CMP.map((x,i)=>`<button data-k="${i}" aria-pressed="${i===k}">${x[0]}</button>`).join('')}</div><div class="figbox"><table class="tt cond ct"><tr>${c[1].map(h=>`<th>${h}</th>`).join('')}</tr>${c[2].map(r=>`<tr>${r.map((v,j)=>`<td>${!j?`<b>${v}</b>`:hide&&v!=='-'?`<button data-v="${v}">اكشف</button>`:v}</td>`).join('')}</tr>`).join('')}</table></div><button class="btn" data-h>${hide?'اكشف الكل':'غطّ الجدول'}</button>`;
+ b.querySelector('.seg').onclick=e=>{const x=e.target.dataset.k;if(x!=null){k=+x;go()}};b.querySelector('[data-h]').onclick=()=>{hide^=1;go()};b.querySelector('table').onclick=e=>{const v=e.target.dataset.v;if(v)e.target.parentNode.textContent=v}};go()}
+}};
+document.getElementById('nav').addEventListener('click',e=>{if(e.target.hash==='#back'){e.preventDefault();if(parent!==self)parent.location.hash='bio';else location.href='../bio/index.html'}});
+document.getElementById('lens').innerHTML=[['param','46%','4%','20%','7s'],['amoeba','40%','52%','46%','9s'],['eug','34%','52%','8%','6s'],['volvox','27%','20%','62%','8s'],['diatom','20%','70%','32%','10s'],['tryp','24%','36%','40%','5s']].map(o=>org(o[0]).replace('class="org"',`style="--s:${o[1]};--x:${o[2]};--y:${o[3]};--t:${o[4]}"`)).join('');
+</script>
+<script src="../app.js"></script>
+</body></html>

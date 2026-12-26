@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>موادي</title>
+<meta name="robots" content="noindex">
+<meta property="og:title" content="موادي: أول ثانوي"><meta property="og:description" content="إنجليزي، أحياء، رياضيات، كيمياء، وجدول الاختبارات">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+<meta name="description" content="موقع مذاكرة شامل لمواد أول ثانوي في مكان واحد، وكل مادة لها عالمها. الرياضيات 1-1 بأشكال هندسية ملونة: دروس فكرة فكرة، رسومات تتحرك، أمثلة خطوة خطوة، براهين، تدريب بأرقام جديدة، اختبارات وأخطائي. والإنجليزي على شكل ملعب: قرامر ومفردات وتعبير. والكيمياء معمل بنفسجي: دروس من شرح الأستاذ، علّل، رموز العناصر ومسائل المول. والأحياء عالم أخضر تحت المجهر: سبع فصول بالرسم، علّل، وبطاقات حفظ. مع جدول الاختبارات. Study hub, geometry, English, exam prep.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700;800&family=Lalezar&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffd23f,#1a1730);--ink:light-dark(#1d1836,#fff4cf);--bar:light-dark(#1d1836,#0f0d1e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:500 16px/1.6 Alexandria,Tahoma,sans-serif;overflow:hidden}
+h1,h2,p{margin:0}[hidden]{display:none!important}:focus-visible{outline:3px solid #ff5a36;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#bar{flex:none;background:var(--bar);color:#fff}
+#bar div{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;max-width:1000px;margin:auto;padding:5px 12px}
+#bar a{flex:none;min-height:44px;display:flex;align-items:center;gap:8px;padding:4px 13px;color:#fff;text-decoration:none;font-weight:700;font-size:15px;border-radius:8px}
+#bar a::before{content:'';width:11px;height:11px;border-radius:3px;background:var(--c)}#bar a[aria-current]{background:#fff;color:#1d1836}
+#home{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch}.w{max-width:1000px;margin:auto;padding:26px 18px 50px}
+h1{font-size:clamp(34px,8vw,50px);font-weight:800;line-height:1.15}#next{margin:4px 0 20px;font-size:17px}
+.shelf{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.bk{position:relative;grid-column:span 2;min-height:250px;border-radius:6px 16px 16px 6px;overflow:hidden;color:#fff;text-decoration:none;display:flex;flex-direction:column;justify-content:flex-end;padding:16px 26px 16px 16px;box-shadow:0 8px 0 #0003;transition:transform .15s}
+.bk.big{grid-column:span 3;min-height:310px}a.bk:hover{transform:translateY(-4px)}
+.bk::after{content:'';position:absolute;inset-block:0;right:0;width:13px;background:#0003}
+.bk svg{position:absolute;inset:0;width:100%;height:100%}.bk>*:not(svg){position:relative}
+.bk h2{font-size:29px;font-weight:800;line-height:1.2}.bk p{font-size:14px;line-height:1.6}
+.pr{display:flex;align-items:center;gap:10px;margin-top:8px;font-size:15px;font-weight:800}.pb{flex:1;height:10px;border-radius:9px;background:#ffffff4d;overflow:hidden}.pb i{display:block;height:100%;background:#fff}
+@media(max-width:640px){.bk{grid-column:span 6;min-height:158px}.bk.big{grid-column:span 6;min-height:232px}.bk h2{font-size:26px}}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:0 18px;margin-top:10px}.days div{border-top:4px solid var(--c);padding:10px 0;font-size:14px}.days b{display:block;font-size:17px}
+#stage{flex:1;position:relative;background:light-dark(#fff,#0b1533)}iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+</style></head><body>
+<nav id="bar" aria-label="المواد"><div><a href="#home" style="--c:#ffd23f">موادي</a><a href="#en" style="--c:#2fbf71">الإنجليزي</a><a href="#bio" style="--c:#8fe3c4">الأحياء</a><a href="#math" style="--c:#6f97ff">الرياضيات</a><a href="#chem" style="--c:#b57bff">الكيمياء</a></div></nav>
+<main id="home"><div class="w"><h1>موادي</h1><p id="next" style="margin-top:14px"></p>
+<div class="shelf">
+<a class="bk big" href="#en" style="background:#12894a"><svg viewBox="0 0 400 310" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#159653" d="M0 0h50v310H0zM100 0h50v310h-50zM200 0h50v310h-50zM300 0h50v310h-50z"/><g fill="none" stroke="#fff" stroke-width="4" opacity=".9"><path d="M-10 96H410"/><circle cx="200" cy="96" r="62"/></g><circle cx="200" cy="96" r="30" fill="#fff"/><path fill="#14231b" d="M200 84l12 9-5 14h-14l-5-14zM200 66l9 5-9 7-9-7zM229 88l-1 11-8-5 2-9zM171 88l1 11 8-5-2-9zM216 121l-10 5 1-10 8-3zM184 121l10 5-1-10-8-3z"/><path d="M0 310V205Q200 160 400 205V310Z" fill="#0b5c31" opacity=".82"/></svg><h2 style="font-family:Lalezar,Alexandria;font-weight:400;font-size:36px">هدف الإنجليزي</h2><p>قرامر، مفردات، تعبير، ومحاكي الاختبار</p><div class="pr" data-p="en"><div class="pb"><i></i></div><span></span></div></a>
+<a class="bk big" href="#math" style="background:#141b3f"><svg viewBox="0 0 400 310" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="200" cy="112" r="92" fill="#1f45e0"/><path d="M200 20 279.700 158H120.300Z" fill="#ffc21a"/><path d="M200 20 279.700 158H200Z" fill="#f0a800"/><circle cx="200" cy="112" r="46" fill="#d1350f"/><circle cx="200" cy="112" r="6" fill="#fff"/><path d="M318 28h52v52h-52z" fill="#00a392"/><path d="M26 66 58 24l28 44Z" fill="#fff"/><circle cx="54" cy="156" r="22" fill="none" stroke="#ffc21a" stroke-width="9"/><path d="M320 178a28 28 0 0 1 56 0Z" fill="#ff7a55"/><path d="M0 310V216H400V310Z" fill="#141b3f" opacity=".9"/></svg><h2>الرياضيات</h2><p>27 درس، رسومات تحركها، وتدريب بدون نهاية</p><div class="pr" data-p="math"><div class="pb"><i></i></div><span></span></div></a>
+<a class="bk" href="#bio" style="background:#0b6b5d"><svg viewBox="0 0 300 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M48 92C30 38 108 6 158 28S282 52 262 108 178 178 118 164 60 132 48 92Z" fill="#8fe3c4" opacity=".9"/><path d="M60 92C46 50 112 20 156 40S266 62 250 104 176 164 122 152 70 124 60 92Z" fill="#1c9a80"/><circle cx="160" cy="92" r="31" fill="#ff7d9c"/><circle cx="168" cy="86" r="12" fill="#c93a62"/><g fill="#ffd23f"><ellipse cx="96" cy="84" rx="17" ry="9" transform="rotate(-28 96 84)"/><ellipse cx="222" cy="92" rx="17" ry="9" transform="rotate(38 222 92)"/><ellipse cx="124" cy="132" rx="15" ry="8"/></g></svg><h2>الأحياء</h2><p>33 درس من عرض أستاذك، والمرسم</p><div class="pr" data-p="bio"><div class="pb"><i></i></div><span></span></div></a>
+<a class="bk" href="#chem" style="background:#6a2bb8"><svg viewBox="0 0 300 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M126 18h48v52l46 78a18 18 0 0 1-16 27H96a18 18 0 0 1-16-27l46-78Z" fill="#fff" opacity=".28"/><path d="M107 104h86l26 45a16 16 0 0 1-14 24H95a16 16 0 0 1-14-24Z" fill="#ff8a3d"/><path d="M118 14h64v10h-64z" fill="#fff"/><g fill="#ffd9b8"><circle cx="138" cy="136" r="9"/><circle cx="166" cy="152" r="6"/><circle cx="158" cy="118" r="5"/><circle cx="148" cy="84" r="6"/><circle cx="158" cy="58" r="4"/></g><path d="M0 250V166H300V250Z" fill="#421583" opacity=".86"/></svg><h2>الكيمياء</h2><p>23 درس، علّل، ووزن المعادلات</p><div class="pr" data-p="chem"><div class="pb"><i></i></div><span></span></div></a>
+<div class="bk" style="background:#d1442a"><svg viewBox="0 0 300 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M150 84V34M150 84 92 124M150 84 214 118"/></g><circle cx="150" cy="84" r="27" fill="#ffd23f"/><circle cx="150" cy="30" r="17" fill="#fff"/><circle cx="88" cy="126" r="17" fill="#fff"/><circle cx="218" cy="120" r="17" fill="#fff"/></svg><h2>الكفايات</h2><p>قريب</p></div>
+</div>
+<h2 style="margin-top:36px;font-size:24px">جدول الاختبارات</h2><div class="days" id="days"></div></div></main>
+<div id="stage" hidden></div>
+<script>{
+const $=i=>document.getElementById(i),DIR={en:'en/index.html',bio:'bio/index.html',math:'math/index.html',chem:'chem/index.html',proto:'proto/index.html'},NAME={en:'الإنجليزي',bio:'الأحياء',math:'الرياضيات',chem:'الكيمياء',proto:'الطلائعيات بالتفصيل'};
+const D=[['الإنجليزي',2026,11,30,'#12894a'],['الأحياء',2026,11,31,'#0b6b5d'],['الرياضيات',2027,0,3,'#1f45e0'],['الكيمياء',2027,0,4,'#6a2bb8'],['الكفايات',2027,0,5,'#d1442a']];
+const left=d=>{const n=new Date();return Math.round((new Date(d[1],d[2],d[3])-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5)};
+const say=n=>n<0?'خلص':n===0?'اليوم':n===1?'بكرة':n===2?'بعد يومين':n<11?`بعد ${n} أيام`:`بعد ${n} يوم`;
+function home(){const x=D.find(d=>left(d)>=0);$('next').textContent=x?`الاختبار الجاي: ${x[0]}، ${say(left(x))}`:'خلصت الاختبارات';
+ $('days').innerHTML=D.map(d=>`<div style="--c:${d[4]}"><b>${d[0]}</b>${new Date(d[1],d[2],d[3]).toLocaleDateString('ar-SA-u-ca-gregory-nu-latn',{weekday:'long',day:'numeric',month:'long'})}<br>${say(left(d))}</div>`).join('');
+ document.querySelectorAll('[data-p]').forEach(e=>{let p=0;try{p=+localStorage.getItem('mw-pct-'+e.dataset.p)||0}catch(x){}e.querySelector('i').style.width=p+'%';e.lastChild.textContent=p+'%'})}
+const fr={};let cur='';
+const load=(k,h)=>{const f=fr[k]=document.createElement('iframe');f.title=NAME[k];f.src=DIR[k]+(h?'#'+h:'');$('stage').append(f);return f};
+addEventListener('storage',e=>{if(!cur&&/^mw-pct/.test(e.key||''))home()});
+self.subjectMoved=h=>{if(cur)history.replaceState(null,'','#'+cur+(h&&h!=='home'?'-'+h:''))};
+function route(){const m=location.hash.slice(1).match(/^(en|bio|math|chem|proto)(?:-(.+))?$/),k=m?.[1]||'';
+ $('home').hidden=!!k;$('stage').hidden=!k;
+ for(const a of $('bar').firstChild.children)a.hash==='#'+(k==='proto'?'bio':k||'home')?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+ for(const f in fr)fr[f].hidden=f!==k;
+ if(k){if(!fr[k])load(k,m[2]);else if(m[2]||cur===k)try{fr[k].contentWindow.location.hash=m[2]||'home'}catch(e){}
+  if(cur!==k&&!m[2]&&fr[k].contentWindow)try{cur=k;const h=fr[k].contentWindow.location.hash.slice(1);if(h)subjectMoved(h)}catch(e){}}
+ cur=k;if(!k)home();const c=document.querySelector('#bar [aria-current]'),n=c.parentElement;n.scrollLeft+=c.getBoundingClientRect().left-n.getBoundingClientRect().left-n.clientWidth/2+c.offsetWidth/2}
+addEventListener('hashchange',route);route();
+// Open the other subjects quietly, so saved progress shows here and switching is instant.
+Object.keys(DIR).filter(k=>k!=='proto').forEach((k,i)=>setTimeout(()=>{if(!fr[k])load(k).hidden=true},1200+i*900));
+}</script>
+</body></html>

@@ -1,0 +1,35 @@
+// A small drawing for every lesson, and a large one for every chapter. f = flat shape, l = line, d = dashed, y = accent.
+const IC={
+'1-1':'<circle class="f" cx="10" cy="46" r="5"/><circle class="f" cx="26" cy="40" r="8"/><circle class="y" cx="48" cy="28" r="13"/>',
+'1-2':'<circle class="f" cx="24" cy="32" r="17"/><circle class="l" cx="40" cy="32" r="17"/><path class="y" d="M32 17a17 17 0 0 1 0 30 17 17 0 0 1 0-30Z"/>',
+'1-3':'<rect class="f" x="4" y="20" width="22" height="24" rx="4"/><path class="l" d="M28 32h14M37 25l7 7-7 7"/><circle class="y" cx="52" cy="32" r="9"/>',
+'1-4':'<circle class="l" cx="16" cy="32" r="11"/><circle class="l" cx="32" cy="32" r="11"/><circle class="l" cx="48" cy="32" r="11"/><circle class="y" cx="48" cy="32" r="5"/>',
+'1-5':'<path class="f" d="M4 48 20 18H60L44 48Z"/><circle class="y" cx="22" cy="40" r="4"/><circle class="y" cx="32" cy="25" r="4"/><circle class="y" cx="43" cy="38" r="4"/>',
+'1-6':'<path class="f" d="M8 10h48v44H8z"/><path class="k" d="M16 22h32M16 42h32"/><path class="k" d="M16 32h20"/><path class="y" d="M42 28h10v9H42z"/>',
+'1-7':'<path class="l" d="M6 40H58"/><circle class="f" cx="8" cy="40" r="6"/><circle class="y" cx="28" cy="40" r="6"/><circle class="f" cx="56" cy="40" r="6"/><path class="l" d="M10 26Q18 16 27 26M30 26Q42 12 55 26"/>',
+'1-8':'<path class="l" d="M6 14 58 50M6 50 58 14"/><path class="y" d="M32 32 14 19.500A22 22 0 0 0 14 44.500Z"/><path class="f" d="M32 32 50 19.500A22 22 0 0 1 50 44.500Z"/>',
+'2-1':'<path class="l" d="M6 22H58M6 44H58"/><path class="t" d="M20 58 44 6"/><circle class="y" cx="37" cy="22" r="6"/><circle class="f" cx="26" cy="44" r="6"/>',
+'2-2':'<path class="l" d="M4 20H60M4 46H60"/><path class="t" d="M16 60 48 4"/><path class="y" d="M39 20h14a14 14 0 0 1-21 12Z"/><path class="f" d="M24 46h14a14 14 0 0 1-21 12Z"/>',
+'2-3':'<path class="f" d="M12 4h8v56h-8zM44 4h8v56h-8z"/><path class="y" d="M20 14h24v6H20zM20 29h24v6H20zM20 44h24v6H20z"/>',
+'2-4':'<path class="f" d="M6 54H58V12Z"/><path class="l" d="M6 54 58 12"/><circle class="y" cx="40" cy="26" r="6"/>',
+'2-5':'<path class="l" d="M12 4V60M4 50H60"/><path class="t" d="M6 58 56 10"/><circle class="y" cx="12" cy="52" r="6"/>',
+'2-6':'<path class="l" d="M4 52H60"/><path class="t" d="M32 14V52"/><path class="d" d="M32 14 10 52M32 14 54 52"/><circle class="y" cx="32" cy="12" r="7"/>',
+'3-1':'<path class="f" d="M4 54 18 12 32 54Z"/><path class="y" d="M36 54V26L60 54Z"/>',
+'3-2':'<path class="f" d="M32 8 58 54H6Z"/><path class="y" d="M32 8 24 22a16 16 0 0 0 16 0ZM6 54h16a16 16 0 0 0-8-14ZM58 54H42a16 16 0 0 1 8-14Z"/>',
+'3-3':'<path class="f" d="M4 44 18 12 32 44Z"/><path class="y" d="M32 44 46 12 60 44Z"/><path class="l" d="M24 54h16M24 60h16"/>',
+'3-4':'<path class="f" d="M8 52 30 10 58 52Z"/><path class="t" d="M30 10 8 52H58"/><circle class="y" cx="10" cy="51" r="7"/>',
+'3-5':'<path class="f" d="M8 52 30 10 58 52Z"/><path class="t" d="M8 52H58"/><circle class="y" cx="10" cy="51" r="7"/><circle class="y" cx="55" cy="51" r="7"/>',
+'3-6':'<path class="f" d="M32 6 52 56H12Z"/><path class="t" d="M17 28l9 4M47 28l-9 4"/><circle class="y" cx="32" cy="8" r="6"/>',
+'3-7':'<path class="l" d="M10 4V56H60"/><path class="f" d="M10 56 32 16 54 56Z"/><circle class="y" cx="10" cy="56" r="6"/>',
+'4-1':'<path class="f" d="M32 6 58 54H6Z"/><circle class="y" cx="32" cy="38" r="14"/>',
+'4-2':'<path class="f" d="M32 8 60 40H4Z"/><path class="t" d="M32 8V40"/><path class="y" d="M32 40 40 58H24Z"/>',
+'4-3':'<path class="f" d="M4 52 14 34 60 52Z"/><path class="t" d="M4 52H60"/><path class="y" d="M14 34 10 41 a10 10 0 0 0 14 -3Z"/>',
+'4-4':'<circle class="f" cx="32" cy="32" r="26"/><path class="k" d="M20 20 44 44M44 20 20 44"/><circle class="y" cx="50" cy="50" r="9"/>',
+'4-5':'<path class="l" d="M4 50H60"/><path class="t" d="M4 50 24 24M60 50 40 24"/><circle class="y" cx="24" cy="24" r="6"/><circle class="f" cx="40" cy="24" r="6"/>',
+'4-6':'<path class="f" d="M6 54H54L42 26Z"/><path class="t" d="M6 54 30 8"/><path class="y" d="M30 8 42 26 20 28Z"/>'};
+const ART={
+1:'<circle class="f" cx="95" cy="75" r="62"/><circle class="l" cx="165" cy="75" r="62"/><path class="y" d="M130 24a62 62 0 0 1 0 102 62 62 0 0 1 0-102Z"/>',
+2:'<path class="f" d="M0 34h260v18H0zM0 98h260v18H0z"/><path class="t" d="M78 150 176 0"/><path class="y" d="M148 43h46a46 46 0 0 1-71 38Z"/>',
+3:'<path class="f" d="M10 128 70 20 130 128Z"/><path class="y" d="M130 128 190 20 250 128Z"/><path class="tk" d="M36 70l14 8M104 70l-14 8M156 70l14 8M224 70l-14 8"/>',
+4:'<circle class="l" cx="130" cy="82" r="66"/><path class="f" d="M130 16 187 115H73Z"/><circle class="y" cx="130" cy="82" r="33"/><circle class="k0" cx="130" cy="82" r="6"/>'};
+const icon=l=>`<svg class="ic" viewBox="0 0 64 64" aria-hidden="true">${IC[l.id]}</svg>`,art=c=>`<svg class="art" viewBox="0 0 260 150" aria-hidden="true">${ART[c.n]}</svg>`;

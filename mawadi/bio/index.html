@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الأحياء</title>
+<script src="../bridge.js"></script>
+<link rel="stylesheet" href="../app.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Changa:wght@500;700;800&family=Readex+Pro:wght@400;500;700&family=STIX+Two+Text:ital,wght@0,500;0,700;1,500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#061d19);--ink:light-dark(#08332c,#e6f8f1);--mut:light-dark(#4a6f67,#9cc4b8);--blue:light-dark(#0b6b5d,#8fe3c4);--fill:#0b6b5d;--red:light-dark(#c42e5a,#ff9db5);--g:light-dark(#cdeadf,#1b4a40);--soft:light-dark(#e6f7f0,#0d332c);--ok:light-dark(#0a7440,#6fe0a4);--okb:light-dark(#d9f7e4,#0f4030);--nob:light-dark(#ffe3ea,#4a1a29);--deep:var(--bg)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+body,.fig text,.cond th,.cond td{font-family:"Readex Pro",Tahoma,sans-serif}h1,h2,h3,.btn,nav a{font-family:Changa,"Readex Pro",sans-serif}
+.txt{font-size:18px}.btn,.opts button,.seg button,.srch,.dots button,.bar textarea,.why,.trap,.msg{border-radius:18px}
+.figbox{background:var(--soft);border:0;border-radius:24px}.fig,.old svg{background:none}.trap{background:#ffd23f;color:#08332c}
+.fig .shape{fill:var(--bg)}.tt{border-radius:14px;overflow:hidden}.cond th,.cond td{font-size:15px}
+.old svg{display:block;width:100%;max-width:480px;margin:auto;direction:ltr}.old .t{fill:var(--ink);font:500 14px "Readex Pro",sans-serif}.old .s{fill:var(--mut);font:12px "Readex Pro",sans-serif}.old .ln{stroke:var(--mut);stroke-width:.8;stroke-dasharray:3 3}
+.stp{background:var(--fill);color:#fff;padding:7px 13px;border-radius:14px}
+.lh{position:relative;display:flex;align-items:flex-end;gap:14px;background:linear-gradient(#c8efff calc(100% - 26px),#58b947 0 calc(100% - 18px),#6b3f1c 0);border-radius:26px;padding:14px 18px 14px;color:#17321c}.lh>div{padding-bottom:22px}.lh a{color:#0b5c4f}.lh .pl{flex:none;height:128px;transform-origin:50% 100%}
+.can{position:absolute;width:74px;top:4px;inset-inline-start:86px;opacity:0;pointer-events:none}.yum .can{animation:wt 1.4s}.yum .pl{animation:ym 1.4s}.no .pl{animation:nn .5s}
+@keyframes wt{0%{opacity:0;transform:none}20%,80%{opacity:1;transform:rotate(-24deg)}to{opacity:0}}@keyframes ym{45%{transform:none}65%{transform:scale(.94,1.14)}82%{transform:scale(1.05,.97)}}@keyframes nn{25%,75%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+@media(max-width:480px){.figbox:has(table){padding:8px}.cond th,.cond td{font-size:14px;padding:8px 5px}}
+.wid{background:var(--soft);border:0;border-radius:24px}.wid .say{background:none}
+.dr{display:block;width:100%;max-width:520px;margin:auto;direction:ltr}.dr path{stroke:var(--ink);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}.dr .nw path{stroke:var(--red);stroke-width:4.500}.dr .tl{stroke:var(--red);stroke-width:2}.dr text{font:700 15px "Readex Pro",Tahoma,sans-serif;fill:var(--ink)}
+.pad{margin:16px 0 12px;border:3px solid var(--fill);border-radius:22px;overflow:hidden;background:var(--bg)}#cv{display:block;width:100%;touch-action:none;color:var(--ink);cursor:crosshair}
+.chk{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:10px 0}.chk label{display:flex;gap:10px;align-items:center;min-height:46px;padding:6px 14px;border-radius:16px;background:var(--soft);font-weight:600}.chk input{width:22px;height:22px;accent-color:var(--fill)}.btn:disabled{opacity:.45}
+.exam p{background:#ffe14d;color:#2b1d00;border-radius:16px;padding:12px 16px!important;margin:0 18px 16px!important}.exam a{color:#8a1a10;font-weight:700}@media(min-width:900px){.exam p{margin:0 auto 16px!important;max-width:864px}}
+</style></head><body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:#17412a;color:#fff}
+nav div{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;max-width:820px;margin:auto;padding:7px 12px}
+nav a{flex:none;color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:6px 15px;border-radius:22px;min-height:44px;display:flex;align-items:center}
+nav a[aria-current]{background:#ffd23f;color:#08332c}
+</style>
+<nav aria-label="أقسام الأحياء"><div id="nav"><a href="#home">الحديقة</a><a href="#draw">المرسم</a><a href="#why">علّل</a><a href="#cards">بطاقات الحفظ</a><a href="#exam">اختبار</a><a href="#mistakes">أخطائي</a><a href="#night">ليلة الاختبار</a></div></nav>
+
+<main id="home">
+<style>
+#home{background:#5a3216}
+.hero{background:linear-gradient(#ffeccb,#ffd8a8);color:#17321c}.hero .in{max-width:900px;margin:auto;padding:16px 18px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:10px;align-items:center}
+.hero h1{font-size:clamp(46px,12vw,92px);line-height:1.1}.hero p{font-size:17px;line-height:1.7}.hero .btn{background:#e8322e;color:#fff;margin-top:12px}#fr{font-weight:700}
+#tree svg{display:block;width:100%;max-width:430px;margin:auto}.gr{height:26px;background:linear-gradient(#58b947 0 10px,#3f9a37 10px 15px,#6b3f1c 15px)}
+.src{background:#6b3f1c;color:#fff3e0;font-size:15px;line-height:1.7}.src p{max-width:900px;margin:auto;padding:2px 18px 16px}
+.bed{position:relative;color:#17321c;padding-top:26px;overflow:hidden}.nt{color:#fff}.bed header{position:relative;z-index:1}.bed h2{font-size:30px;line-height:1.3}.bed small{font-size:16px;font-weight:500}
+.sun{position:absolute;top:14px;left:max(14px,50% - 390px);width:110px}.stars{position:absolute;inset:0 0 40%;background:radial-gradient(circle,#fff 1.500px,transparent 2px) 0 0/83px 67px,radial-gradient(circle,#ffe9a8 1.200px,transparent 2px) 31px 22px/121px 91px}
+.rows{--r:262px;position:relative;display:grid;grid-template-columns:repeat(var(--n),minmax(0,150px));justify-content:center;grid-auto-rows:var(--r);background:linear-gradient(transparent 172px,#58b947 0 181px,#3f9a37 0 187px,#6b3f1c 0) 0 0/100% var(--r);padding-inline:8px}
+.rows a{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:#3a2008}
+.rows .pl{height:150px;margin-top:28px;flex:none;transform-origin:50% 100%;transition:transform .2s}.rows .done .pl{animation:wind 5s ease-in-out infinite}.rows a:nth-child(even) .pl{animation-delay:-2s}.rows a:hover .pl{transform:scale(1.07)}@keyframes wind{0%,to{transform:rotate(-2deg)}50%{transform:rotate(2.500deg)}}
+.rows span{margin-top:16px;width:calc(100% - 10px);max-width:134px;min-height:52px;padding:5px 7px;display:grid;place-items:center;text-align:center;background:#ffe9c4;border-radius:12px;font-weight:700;font-size:15px;line-height:1.3}.rows .done span{background:#ffe14d}
+.soil{background:#6b3f1c;padding:0 16px 22px;margin-top:-1px}.deep{display:block;width:fit-content;margin:auto;padding:11px 20px;border-radius:30px;background:#e8322e;color:#fff;font-weight:700;text-align:center;text-decoration:none}.deep:hover{background:#c42420}
+@media(max-width:600px){.rows{grid-template-columns:repeat(3,minmax(0,1fr))}.rows.n4{grid-template-columns:repeat(2,minmax(0,150px))}.hero h1{font-size:44px}.hero p{font-size:15.500px}.sun{width:84px}.bed h2{font-size:26px}}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+</style>
+<section class="hero"><div class="in"><div><h1>الأحياء</h1><p id="cont"></p><p id="fr"></p><a class="btn" id="go" href="#l-1-1">ابدأ</a></div><div id="tree"></div></div><div class="gr"></div></section>
+<div class="src"><p>المعلومات من عرض أستاذك «كامل مقرر أحياء 1» ومعها رقم الشريحة. و«ببساطة» و«انتبه» شرح يسهلها عليك.</p></div>
+<div class="src exam"><p><b>سؤال رسم مؤكد في النهائي:</b> البكتيريا أو الأميبا أو المشروم، مع 3 بيانات. <a href="#draw">تدرب في المرسم</a></p></div>
+<div id="chs"></div>
+</main>
+<main id="page" hidden>
+<style>
+.card{background:var(--soft);border-radius:26px;padding:22px;margin-bottom:14px}.card h2{font-size:23px;margin-bottom:14px}.card p{font-size:18px;background:var(--okb);padding:12px 16px;border-radius:16px;margin-bottom:12px}
+.card.big{min-height:230px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.card.big h2{font-size:32px}
+</style>
+<div class="body w" id="pb"></div>
+</main>
+<script src="../math/figs.js"></script><script src="../chem/figs.js"></script><script src="slides.js"></script><script src="explain.js"></script><script src="figs.js"></script><script>const CFG={id:'bio',doc:'bio2',key:'mw-bio-2',from:'من عرض أستاذك',calc:0,per:4,laws:['',''],
+
+pages(PG,{F,shuf,$}){CFG.studio(PG,{shuf});
+// Both pages show a prompt, reveal the answer, and bring back what was missed.
+const deck=(all,o)=>b=>{let L=[],i=0,k=0,n=0;const go=()=>{b.innerHTML=`<h1>${o.t}</h1><p class="lead">${o.d}</p><div class="seg">${[0,...CH.map(c=>c.n)].map(n=>`<button data-c="${n}" aria-pressed="${n===k}">${n?'الفصل '+n:'الكل'}</button>`).join('')}</div>${i<L.length?`<div class="prog"><i style="width:${100*i/L.length}%"></i></div><div class="card ${o.c}"><h2>${o.p}${F(L[i][0])}</h2><div id="an"><button class="btn" data-r>${o.r}</button></div></div>`:`<p class="score" dir="ltr">${n}</p><p class="txt">خلصتها كلها.</p><button class="btn" data-a>أعدها</button>`}`;
+ b.querySelector('.seg').onclick=e=>{const c=e.target.dataset.c;if(c!=null){k=+c;st()}};const r=b.querySelector('[data-r]'),a=b.querySelector('[data-a]');if(a)a.onclick=st;
+ if(r)r.onclick=()=>{$('an').innerHTML=`<p>${F(L[i][1])}</p><div class="row" style="justify-content:center"><button class="btn" data-y>عرفتها</button><button class="btn alt" data-n>ما عرفتها</button></div>`;$('an').querySelector('[data-y]').onclick=()=>{i++;go()};$('an').querySelector('[data-n]').onclick=()=>{L.push(L[i]);i++;go()}}},
+ st=()=>{L=shuf(all.filter(w=>!k||w[2]===k));n=L.length;i=0;go()};st()};
+PG.why=deck(WHY,{t:'علّل',d:'قل السبب بصوتك أول، وبعدين اكشف الجواب. اللي ما عرفته يرجع لك.',c:'',p:'علّل: ',r:'اكشف الجواب'});
+PG.cards=deck(TERMS,{t:'بطاقات الحفظ',d:'قل المعنى من راسك، وبعدين اكشفه. اللي ما عرفته يرجع لك.',c:'big',p:'',r:'وش معناها؟'});
+}}</script>
+<script src="studio.js"></script><script src="look.js"></script>
+<script src="../app.js"></script>
+</body></html>
