@@ -30,7 +30,7 @@ nav div{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;max-width:820p
 nav a{flex:none;color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:6px 15px;border-radius:22px;min-height:44px;display:flex;align-items:center}
 nav a[aria-current]{background:#ffd23f;color:#08332c}
 </style>
-<nav aria-label="أقسام الأحياء"><div id="nav"><a href="#home">الحديقة</a><a href="#draw">المرسم</a><a href="#why">علّل</a><a href="#cards">بطاقات الحفظ</a><a href="#exam">اختبار</a><a href="#mistakes">أخطائي</a><a href="#night">ليلة الاختبار</a></div></nav>
+<nav aria-label="أقسام الأحياء"><div id="nav"><a href="#home">الحديقة</a><a href="#slideq">من نص العرض</a><a href="#draw">المرسم</a><a href="#why">علّل</a><a href="#cards">بطاقات الحفظ</a><a href="#exam">اختبار</a><a href="#mistakes">أخطائي</a><a href="#night">ليلة الاختبار</a></div></nav>
 
 <main id="home">
 <style>
@@ -52,6 +52,7 @@ nav a[aria-current]{background:#ffd23f;color:#08332c}
 <section class="hero"><div class="in"><div><h1>الأحياء</h1><p id="cont"></p><p id="fr"></p><a class="btn" id="go" href="#l-1-1">ابدأ</a></div><div id="tree"></div></div><div class="gr"></div></section>
 <div class="src"><p>المعلومات من عرض أستاذك «كامل مقرر أحياء 1» ومعها رقم الشريحة. و«ببساطة» و«انتبه» شرح يسهلها عليك.</p></div>
 <div class="src exam"><p><b>سؤال رسم مؤكد في النهائي:</b> البكتيريا أو الأميبا أو المشروم، مع 3 بيانات. <a href="#draw">تدرب في المرسم</a></p></div>
+<div class="src exam"><p><b>جديد:</b> أسئلة من نص عرض الأستاذ، ومع كل جواب جملته ورقم شريحته. <a href="#slideq">ابدأ الحل</a></p></div>
 <div id="chs"></div>
 </main>
 <main id="page" hidden>
@@ -63,7 +64,7 @@ nav a[aria-current]{background:#ffd23f;color:#08332c}
 </main>
 <script src="../math/figs.js"></script><script src="../chem/figs.js"></script><script src="slides.js"></script><script src="explain.js"></script><script src="figs.js"></script><script>const CFG={id:'bio',doc:'bio2',key:'mw-bio-2',from:'من عرض أستاذك',calc:0,per:4,laws:['',''],
 
-pages(PG,{F,shuf,$}){CFG.studio(PG,{shuf});
+pages(PG,{F,shuf,$}){CFG.studio(PG,{shuf});CFG.slideq(PG,{F,shuf,$});
 // Both pages show a prompt, reveal the answer, and bring back what was missed.
 const deck=(all,o)=>b=>{let L=[],i=0,k=0,n=0;const go=()=>{b.innerHTML=`<h1>${o.t}</h1><p class="lead">${o.d}</p><div class="seg">${[0,...CH.map(c=>c.n)].map(n=>`<button data-c="${n}" aria-pressed="${n===k}">${n?'الفصل '+n:'الكل'}</button>`).join('')}</div>${i<L.length?`<div class="prog"><i style="width:${100*i/L.length}%"></i></div><div class="card ${o.c}"><h2>${o.p}${F(L[i][0])}</h2><div id="an"><button class="btn" data-r>${o.r}</button></div></div>`:`<p class="score" dir="ltr">${n}</p><p class="txt">خلصتها كلها.</p><button class="btn" data-a>أعدها</button>`}`;
  b.querySelector('.seg').onclick=e=>{const c=e.target.dataset.c;if(c!=null){k=+c;st()}};const r=b.querySelector('[data-r]'),a=b.querySelector('[data-a]');if(a)a.onclick=st;
@@ -72,6 +73,6 @@ const deck=(all,o)=>b=>{let L=[],i=0,k=0,n=0;const go=()=>{b.innerHTML=`<h1>${o.
 PG.why=deck(WHY,{t:'علّل',d:'قل السبب بصوتك أول، وبعدين اكشف الجواب. اللي ما عرفته يرجع لك.',c:'',p:'علّل: ',r:'اكشف الجواب'});
 PG.cards=deck(TERMS,{t:'بطاقات الحفظ',d:'قل المعنى من راسك، وبعدين اكشفه. اللي ما عرفته يرجع لك.',c:'big',p:'',r:'وش معناها؟'});
 }}</script>
-<script src="studio.js"></script><script src="look.js"></script>
+<script src="studio.js"></script><script src="slideq.js"></script><script src="look.js"></script>
 <script src="../app.js"></script>
 </body></html>
