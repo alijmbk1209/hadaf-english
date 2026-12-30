@@ -30,7 +30,7 @@ nav div{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;max-width:820p
 nav a{flex:none;color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:6px 15px;border-radius:22px;min-height:44px;display:flex;align-items:center}
 nav a[aria-current]{background:#ffd23f;color:#08332c}
 </style>
-<nav aria-label="أقسام الأحياء"><div id="nav"><a href="#home">الحديقة</a><a href="#slideq">من نص العرض</a><a href="#draw">المرسم</a><a href="#why">علّل</a><a href="#cards">بطاقات الحفظ</a><a href="#exam">اختبار</a><a href="#mistakes">أخطائي</a><a href="#night">ليلة الاختبار</a></div></nav>
+<nav aria-label="أقسام الأحياء"><div id="nav"><a href="#home">الحديقة</a><a href="#full">الاختبار الشامل</a><a href="#slideq">من نص العرض</a><a href="#draw">المرسم</a><a href="#why">علّل</a><a href="#cards">بطاقات الحفظ</a><a href="#exam">اختبار قصير</a><a href="#mistakes">أخطائي</a><a href="#night">ليلة الاختبار</a></div></nav>
 
 <main id="home">
 <style>
@@ -53,6 +53,7 @@ nav a[aria-current]{background:#ffd23f;color:#08332c}
 <div class="src"><p>المعلومات من عرض أستاذك «كامل مقرر أحياء 1» ومعها رقم الشريحة. و«ببساطة» و«انتبه» شرح يسهلها عليك.</p></div>
 <div class="src exam"><p><b>سؤال رسم مؤكد في النهائي:</b> البكتيريا أو الأميبا أو المشروم، مع 3 بيانات. <a href="#draw">تدرب في المرسم</a></p></div>
 <div class="src exam"><p><b>جديد:</b> أسئلة من نص عرض الأستاذ، ومع كل جواب جملته ورقم شريحته. <a href="#slideq">ابدأ الحل</a></p></div>
+<div class="src exam"><p><b>الاختبار الشامل:</b> كل أسئلة الفصل، وتقدر توقف وتكمل. <a href="#full">ابدأ</a></p></div>
 <div id="chs"></div>
 </main>
 <main id="page" hidden>
@@ -62,7 +63,7 @@ nav a[aria-current]{background:#ffd23f;color:#08332c}
 </style>
 <div class="body w" id="pb"></div>
 </main>
-<script src="../math/figs.js"></script><script src="../chem/figs.js"></script><script src="slides.js"></script><script src="explain.js"></script><script src="figs.js"></script><script>const CFG={id:'bio',doc:'bio2',key:'mw-bio-2',from:'من عرض أستاذك',calc:0,per:4,laws:['',''],
+<script src="../math/figs.js"></script><script src="../chem/figs.js"></script><script src="slides.js"></script><script src="explain.js"></script><script src="figs.js"></script><script>const CFG={id:'bio',doc:'bio2',key:'mw-bio-2',from:'من عرض أستاذك',calc:0,full:1,per:4,laws:['',''],
 
 pages(PG,{F,shuf,$}){CFG.studio(PG,{shuf});CFG.slideq(PG,{F,shuf,$});
 // Both pages show a prompt, reveal the answer, and bring back what was missed.
