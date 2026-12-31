@@ -32,4 +32,4 @@ const ART={
 2:'<path class="f" d="M0 34h260v18H0zM0 98h260v18H0z"/><path class="t" d="M78 150 176 0"/><path class="y" d="M148 43h46a46 46 0 0 1-71 38Z"/>',
 3:'<path class="f" d="M10 128 70 20 130 128Z"/><path class="y" d="M130 128 190 20 250 128Z"/><path class="tk" d="M36 70l14 8M104 70l-14 8M156 70l14 8M224 70l-14 8"/>',
 4:'<circle class="l" cx="130" cy="82" r="66"/><path class="f" d="M130 16 187 115H73Z"/><circle class="y" cx="130" cy="82" r="33"/><circle class="k0" cx="130" cy="82" r="6"/>'};
-const icon=l=>`<svg class="ic" viewBox="0 0 64 64" aria-hidden="true">${IC[l.id]}</svg>`,art=c=>`<svg class="art" viewBox="0 0 260 150" aria-hidden="true">${ART[c.n]}</svg>`;
+const icon=l=>`<svg class="ic" viewBox="0 0 64 64" aria-hidden="true">${IC[l.id]||'<path d="M16 8h32v48H16Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><path d="M24 24l5 5 10-11M24 42l5 5 10-11" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>'}</svg>`,art=c=>`<svg class="art" viewBox="0 0 260 150" aria-hidden="true">${ART[c.n]}</svg>`;

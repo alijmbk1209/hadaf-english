@@ -57,7 +57,7 @@ function parSVG(o,deg){const fl=o.fl,th=(deg??(fl?115:65))*Math.PI/180,c=Math.co
  for(let i=0;i<8;i++){const p=i<4?U:D,l=o.l?.[i+1]??(o.n?i+1:'');if(l==='')continue;const long=String(l).length>4,a=mids[i%4]*Math.PI/180,r=long?26:21;let x=p[0]+Math.cos(a)*r*1.25,y=p[1]-Math.sin(a)*r*.95;if(long){x=p[0]+(Math.cos(a)>0?56:-56);y=p[1]+(Math.sin(a)>0?-16:17)}
   const h=o.hi?.includes(i+1)||o.l;g+=(o.hi?.includes(i+1)?`<circle class="hi" cx="${x}" cy="${y}" r="12"/>`:'')+T(x,y,l,(o.cls?o.cls[i]:h?'red':'')+(long?' sm':''))}
  return SV(320,180,g,'مستقيمان وقاطع')}
-const FIG=f=>!f?'':f[0]==='w'?`<div class="wid" data-w="${f[1]}" data-o="${f[2]||''}"></div>`:`<div class="figbox">${F_[f[0]](f[1])}</div>`;
+const FIG=f=>!f?'':f[0]==='bk'?`<svg class="bk" role="img" aria-label="من صفحة ${f[1][0]} في الكتاب" viewBox="0 ${f[1][2]} 760 ${f[1][3]}"><image href="book/${f[1][1]}.jpg" width="760" height="${f[1][4]}"/></svg>`:f[0]==='w'?`<div class="wid" data-w="${f[1]}" data-o="${f[2]||''}"></div>`:`<div class="figbox">${F_[f[0]](f[1])}</div>`;
 
 /* ---------- movable drawings ---------- */
 const WID={mount(root){root.querySelectorAll('.wid:not([data-on])').forEach(e=>{e.dataset.on=1;WID[e.dataset.w](e,e.dataset.o)})},
